@@ -6,7 +6,12 @@ This wiki is meant to be the "authoritative" source of truth for public informat
 
 [[Current Roadmap]]
 
+### Other econARK places
+
+Project boards: [Issues & PRs](https://github.com/orgs/econ-ark/projects/1), [To Dos](https://github.com/orgs/econ-ark/projects/2)
+
+Project website: [Econ-Ark.org](https://econ-ark.org/)
+
 ### Wiki pages to add:
 
 * document release history/process + current release
-* links to the project boards, econ-ark website, and anywhere else folks might want to go
