@@ -112,4 +112,7 @@ End Date: December 31st 2019
 * Document new deep model structure
 
 ### Begin planning HARK 2.0
-* Generate a design document for HARK 2.0.  What is the overarching structure, and what other frameworks would fit within it?  Incorporate Jackie’s work with Mesa and agent-based modeling, and/or Pablo’s work with dolARK?
+* Generate a design document for HARK 2.0.  What is the overarching structure, and what other frameworks would fit within it?  
+   * Foundation for modeling improvements is Pablo's work on dolo/dolARK
+   * Map out future "frameworks" besides HARK
+      * Incorporate Jackie’s work with Mesa and agent-based modeling, and/or 
