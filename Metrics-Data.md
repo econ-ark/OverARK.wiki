@@ -15,3 +15,9 @@ List of papers that use HARK (papers published up to [tbd, 3/?/2019]):
 List of papers that cite but do not use HARK (papers published up to [tbd, 3/?/2019]):
 
 *
+
+### Courses that teach HARK
+
+| Course Name  | Institution | Instructor | Term | Link to More Info |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| add content  |  add content  |  add content  |  add content  |  add content  | 
