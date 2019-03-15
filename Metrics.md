@@ -115,3 +115,18 @@ Also we don't currently have an easy way to track how long the issues are open, 
 Current total: TBD
 
 This will be easy enough to track once we build a test coverage check into our continuous integration pipeline.
+
+## "Nice to have" metrics 
+
+These may be added to the list above when the crucial and significant metrics have been worked through.
+
+* Events 
+  * Overall number of events, number of attendees, number of volunteer teachers and mentors
+* Online activity
+  * Website usage stats (separate from mybinder usage stats)
+  * Total # of contributors on Github
+  * Stars on Github
+  * "Watchers" on Github
+  * Mentions on social media
+* Misc
+  * Number of collaborating/partner projects or organizations
