@@ -4,13 +4,13 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 | Priority | Category | Metric Name | Value | More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Crucial  | Outputs  | Papers that use HARK | tbd  | link  | 
-| Crucial  | Outputs  | Papers that cite HARK | tbd  | link  | 
-| Crucial | Online Activity | Major contributors on Github | tbd | link |
-| Crucial  | Funding | Number of grants | 2  | link  | 
-| Crucial | Misc | Features added to HARK | tbd | link |
-| Significant | Outputs |  Courses that teach HARK | tbd | link |
-| Significant | Outputs |  Conference talks about HARK | tbd | link |
+| Crucial  | Outputs  | Papers that use HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | 
+| Crucial  | Outputs  | Papers that cite HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | 
+| Crucial | Online Activity | Major contributors on Github | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors-on-github) |
+| Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  | 
+| Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) |
+| Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |
+| Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) |
 
 
 ### Metric Details
