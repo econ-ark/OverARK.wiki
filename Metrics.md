@@ -2,6 +2,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 ## Summary
 
+(Note: this page does not yet include our "nice to have" metrics)
+
 | Priority | Category | Metric Name | Value | More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Crucial  | Outputs  | Papers that use HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | 
@@ -11,11 +13,16 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) |
 | Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |
 | Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) |
-| Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics/_edit#events-at-central-banks--government-institutions) |
-| Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics/_edit#professional-events) |
-
-
-
+| Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) |
+| Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) |
+| Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) |
+| Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) |
+| Significant | Online Activity | Forks on Github | 65| [link](https://github.com/econ-ark/HARK/network/members) |
+| Significant | Online Activity | Issues submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
+| Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
+| Significant | Online Activity | PRs submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
+| Significant | Online Activity | Average response time to Github PRs | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
+| Significant | Misc | % test coverage of HARK | tbd | [link]() |
 
 ### Metric Details
 
@@ -86,3 +93,25 @@ Current total: TBD
 ##### Professional events
 
 Current total: TBD
+
+#### MyBinder Usage
+
+Current total: TBD
+
+#### Pip & Conda Installations
+
+Current total: TBD
+
+#### Github issues & PRs
+
+Current totals: 119 (issues) and 119 (PRs)
+
+Currently we're just getting all issues and PRs, but ideally we would distinguish between issues/PRs from core contributors and from the community.
+
+Also we don't currently have an easy way to track how long the issues are open, although it should be fairly easy to write a script to calculate this via the Github API, and probably someone has already written a script that does this.
+
+#### % test coverage
+
+Current total: TBD
+
+This will be easy enough to track once we build a test coverage check into our continuous integration pipeline.
