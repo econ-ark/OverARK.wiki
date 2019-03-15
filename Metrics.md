@@ -22,7 +22,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
 | Significant | Online Activity | PRs submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
 | Significant | Online Activity | Average response time to Github PRs | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
-| Significant | Misc | % test coverage of HARK | tbd | [link]() |
+| Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) |
 
 ### Metric Details
 
