@@ -21,3 +21,7 @@ List of papers that cite but do not use HARK (papers published up to [tbd, 3/?/2
 | Course Name  | Institution | Instructor | Term | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | add content  |  add content  |  add content  |  add content  |  add content  | 
+
+### Economic modeling features added to HARK
+
+As part of the release process, the release manager (current @shaunagm) checks in the release notes for additional economic modeling features and adds them here.  Submitters of pull requests will be asked to specify if their changes add any new features and/or families of features.
