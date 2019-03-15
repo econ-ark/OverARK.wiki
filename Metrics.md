@@ -11,6 +11,10 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) |
 | Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |
 | Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) |
+| Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics/_edit#events-at-central-banks--government-institutions) |
+| Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics/_edit#professional-events) |
+
+
 
 
 ### Metric Details
@@ -61,7 +65,6 @@ Current total: TBD
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | add content  |  add content  |  add content  |  add content  |  add content  | 
 
-
 #### Conference talks about HARK
 
 Current total: TBD
@@ -71,3 +74,15 @@ Conference talks about HARK should be listed on the econ-ark Google calendar.  P
 | Date  | Presenter | Venue | Talk Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | add content  |  add content  |  add content  |  add content  |  add content  | 
+
+#### Events
+
+By events, we mean in-person meetings hosted by, run by, or dedicated in large part to discussing or working on HARK.  These can occur as part of a larger event, but are distinct from, say, giving a talk at a conference or meetup.
+
+##### Events at central banks & government institutions 
+
+Current total: TBD
+
+##### Professional events
+
+Current total: TBD
