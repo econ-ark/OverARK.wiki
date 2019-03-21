@@ -12,7 +12,9 @@ All version releases, however small, will include release notes, with any known 
 
 All pull requests, immediately after merging, should be given the label "add to release notes".  When a new release occurs, the summaries from the pull requests will be incorporated into the release notes and the label will be removed.
 
- 
+#### Odds and Ends 
+
+* All releases after 0.9.1 are [tagged in the HARK Github repository](https://github.com/econ-ark/HARK/tags) using the format `release-$versionNumber`
 
 
 
