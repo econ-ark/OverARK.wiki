@@ -1,6 +1,13 @@
 ### Release in progress
 
-**Tag: 0.10.1**
+**Tag: 0.10.0**
+
+Steps:
+- [ ] Tag PRs that need release notes (**Warning:** need to confirm precise hash of 0.9.1 with OTS to make sure I've tagged everything)
+- [ ] Collect release notes and add to release-notes.txt (see [here](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html) for instructions for first time setup)
+- [ ] Bump version number in setup.py and README
+- [ ] Push to PyPI (**Warning:** make sure to use a non-stable tag for most versions)
+- [ ] Tag release on Github
 
 _Note: we'll have to put a warning on this release that the notes don't contain all changes.  I think a fair number of changes have been made over the last ten months through pushing directly to the repo, rather than submitting PRs, and those changes will be very hard to document._
 
