@@ -3,10 +3,20 @@
 **Tag: 0.10.0**
 
 Steps:
-- [x] Tag PRs that need release notes (**Warning:** need to confirm precise hash of 0.9.1 with OTS to make sure I've tagged everything)
-- [ ] Collect release notes and add to release-notes.txt (see [here](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html) for instructions for first time setup)
+
+One time setup steps:
+- [x] get accounts transferred from OTS to us
+- [ ] determine appropriate [pre-release tag](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
+- [ ] create release notes txt file (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
+- [ ] work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI
+
+Regular release steps:
+
+- [x] Tag PRs that need release notes (**Warning:** double-check I got everything once OTS tells us what commit is on PyPI currently)
+- [ ] Collect release notes and add to release-notes.txt 
 - [ ] Bump version number in setup.py and README
-- [ ] Package & push to PyPI (**Warnings:** need to get account info from OTS; needs to use appropriate [pre-release tag](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning))
+- [ ] Package & push to test PyPI 
+- [ ] If above works, push to regular PuPI
 - [ ] Tag release on Github
 
 _Note: we'll have to put a warning on this release that the notes don't contain all changes.  I think a fair number of changes have been made over the last ten months through pushing directly to the repo, rather than submitting PRs, and those changes will be very hard to document._
