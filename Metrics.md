@@ -7,7 +7,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial  | Outputs  | Papers that use HARK | 4  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |
 | Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |
 | Crucial  | Outputs  | Number of REMARKs | tbd  | link  | no | 
-| Crucial | Online Activity | Major contributors on Github | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors-on-github) | no |
+| Crucial | Online Activity | Major contributors| tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
 | Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) | no |
@@ -50,7 +50,6 @@ List of papers that cite but do not use HARK:
 * ["When Inequality Matters for Macro and Macro Matters for Inequality" by Ahn et al (2017) - NBER Macroeconomics Annual](https://www.journals.uchicago.edu/doi/abs/10.1086/696046)
 * [this book, can't determine which chapter or who it's authored by](https://books.google.com/books?hl=en&lr=&id=pDdbDwAAQBAJ&oi=fnd&pg=PT5&dq="econ-ark"&ots=Y_-HLQ3f8S&sig=W8gQ5NiHudZtgFBGS6LznCB0kqY#v=onepage&q=%22econ-ark%22&f=false) (not counting this yet)
 
-
 Papers found but not included in lists above:
 
 * ["Sticky Expectations and Consumption Dynamics" by Carroll et al (2019)](http://www.econ2.jhu.edu/people/ccarroll/papers/cAndCwithStickyE/) - not published, possibly just an update of the nber.org paper?
@@ -60,13 +59,24 @@ Papers found but not included in lists above:
 * "Fiftieth Anniversary Handbook of the American Farm Economic Association" - published in 1961, so unless HARK has a time travel module...
 * ["Scarred Consumption"](https://static1.squarespace.com/static/5bbd7f9165019f8db3ff3f07/t/5c3e3fa30ebbe8bff0f819f1/1547583402626/Draft_MalmendierShen_04jan2019.pdf) - was returned on the search but I don't see where it cites or uses econ-ark
 
-#### Number of major contributors on Github 
+#### Number of major contributors
 
 Current total: TBD
 
-We still need to determine how we want to track this.  The simplest choice is just using [Github's contributor page for HARK](https://github.com/econ-ark/HARK/graphs/contributors) but this doesn't capture content of contributions and can't include non-code and non-HARK contributions, which will likely be significant.
+Defining what one means by "major contribution" is never an easy task.  Often we end up overvaluing the most legible and track-able contributions.  The list below is only an initial attempt at definition, and the numerical values provided merely a ballpark figure.  
 
-Probably we should start by defining "major contribution"
+Forms of "major contribution":
+
+* adding a single REMARK
+* adding at least three DEMARKs 
+* adding a new model to HARK
+* adding at least three smaller tools or solvers
+* significantly increasing test coverage (> 5%)
+* significantly improving documentation (sustained documentation help over time)
+
+List of major contributors:
+
+* 
 
 #### Number of grants
 
