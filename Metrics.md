@@ -59,6 +59,15 @@ Papers found but not included in lists above:
 * "Fiftieth Anniversary Handbook of the American Farm Economic Association" - published in 1961, so unless HARK has a time travel module...
 * ["Scarred Consumption"](https://static1.squarespace.com/static/5bbd7f9165019f8db3ff3f07/t/5c3e3fa30ebbe8bff0f819f1/1547583402626/Draft_MalmendierShen_04jan2019.pdf) - was returned on the search but I don't see where it cites or uses econ-ark
 
+#### Number of REMARKs
+
+Current total: TBD
+
+The process for newly added REMARKs is outlined [here](https://github.com/econ-ark/OverARK/issues/15), and involves updating the list just below.  We need to go back and add already existing REMARKs to the list as well:
+
+REMARKs:
+* 
+
 #### Number of major contributors
 
 Current total: TBD
