@@ -28,17 +28,15 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 #### Papers that use/cite HARK
 
-This list should be a subset of papers that cite HARK.  We find papers that cite HARK using a combination of Google Scholar, Web of Science and SCOPUS, and briefly read to determine whether they use or merely cite HARK and list them accordingly
+Current total: TBD (last checked 3/28/2019)
 
-Quick links to searches:
-* [Google scholar "econ-ark"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q=econ-ark&btnG=)
-* [Google scholar for doi](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q=https%3A%2F%2Fdoi.org%2F10.5281%2Fzenodo.1001067&btnG=)
+We find papers that cite HARK using a combination of Google Scholar, by searching [for "econ-ark"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q=econ-ark&btnG=) and [for the doi](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q=https%3A%2F%2Fdoi.org%2F10.5281%2Fzenodo.1001067&btnG=).
 
-List of papers that use HARK (papers published up to [tbd, 3/?/2019]):
+List of papers that use HARK:
 
 * 
 
-List of papers that cite but do not use HARK (papers published up to [tbd, 3/?/2019]):
+List of papers that cite but do not use HARK:
 
 *
 
