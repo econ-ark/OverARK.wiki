@@ -8,7 +8,9 @@ New features and other significant changes will lead us to increment in the "Min
 
 #### Release Notes
 
-All version releases, however small, will include release notes, with any known breaking changes indicated in those notes.  In order for a pull request to be merged, it should include a summary line to go in the release notes.  If the pull request introduces known breaking changes, the PR should also include a description of how to adapt your code to fix the breaking change, illustrated with an example.
+All version releases, however small, will include release notes.  Release notes will be grouped by major features, minor features, and other changes, and will specify any known/potential breaking changes.
+
+In order for a pull request to be merged, it should include a summary line to go in the release notes.  People should indicate if whether the pull request should be categorized as 'major features', 'minor features' or 'other changes'.  If the pull request introduces known breaking changes, it should also include a description of how to adapt your code to fix the breaking change, illustrated with an example.
 
 All pull requests, immediately after merging, should be given the label "add to release notes".  When a new release occurs, the summaries from the pull requests will be incorporated into the release notes and the label will be removed.
 
