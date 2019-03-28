@@ -2,29 +2,27 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 ## Summary
 
-(Note: this page does not yet include our "nice to have" metrics)
-
-| Priority | Category | Metric Name | Value | More Info |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Crucial  | Outputs  | Papers that use HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | 
-| Crucial  | Outputs  | Papers that cite HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  |
-| Crucial  | Outputs  | Number of REMARKs | tbd  | link  | 
-| Crucial | Online Activity | Major contributors on Github | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors-on-github) |
-| Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  | 
-| Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) |
-| Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |
-| Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) |
-| Significant  | Outputs  | Number of DEMARKs | tbd  | link  | 
-| Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) |
-| Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) |
-| Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) |
-| Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) |
-| Significant | Online Activity | Forks on Github | 65| [link](https://github.com/econ-ark/HARK/network/members) |
-| Significant | Online Activity | Issues submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
-| Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
-| Significant | Online Activity | PRs submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
-| Significant | Online Activity | Average response time to Github PRs | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) |
-| Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) |
+| Priority | Category | Metric Name | Value | More Info | In Use |
+| ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
+| Crucial  | Outputs  | Papers that use HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | no |
+| Crucial  | Outputs  | Papers that cite HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | no |
+| Crucial  | Outputs  | Number of REMARKs | tbd  | link  | no | 
+| Crucial | Online Activity | Major contributors on Github | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors-on-github) | no |
+| Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
+| Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
+| Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) | no |
+| Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | no |
+| Significant  | Outputs  | Number of DEMARKs | tbd  | link  |  no |
+| Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | no |
+| Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | no |
+| Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
+| Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) | no |
+| Significant | Online Activity | Forks on Github | 65| [link](https://github.com/econ-ark/HARK/network/members) | yes |
+| Significant | Online Activity | Issues submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
+| Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |
+| Significant | Online Activity | PRs submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
+| Significant | Online Activity | Average response time to Github PRs | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |
+| Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) | no |
 
 ### Metric Details
 
