@@ -4,8 +4,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 | Priority | Category | Metric Name | Value | More Info | In Use |
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| Crucial  | Outputs  | Papers that use HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | no |
-| Crucial  | Outputs  | Papers that cite HARK | tbd  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | no |
+| Crucial  | Outputs  | Papers that use HARK | 4  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |
+| Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |
 | Crucial  | Outputs  | Number of REMARKs | tbd  | link  | no | 
 | Crucial | Online Activity | Major contributors on Github | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors-on-github) | no |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
@@ -28,17 +28,37 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 #### Papers that use/cite HARK
 
-Current total: TBD (last checked 3/28/2019)
+Current total: 4 use, 2 cite (last checked 3/28/2019)
 
-We find papers that cite HARK using a combination of Google Scholar, by searching [for "econ-ark"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q=econ-ark&btnG=) and [for the doi](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q=https%3A%2F%2Fdoi.org%2F10.5281%2Fzenodo.1001067&btnG=).
+We find papers that cite HARK using a combination of Google Scholar, by searching for "econ-ark" and for the various DOIs for HARK [listed on Zenodo](https://zenodo.org/record/1332015).  It's important to note that Google Scholar is only able to search abstracts and only for the past year, so we may end up wanting to supplement with Web of Science.
+
+Searches:
+* ["econ-ark"](https://scholar.google.com/scholar?scisbd=2&q="econ-ark"&hl=en&as_sdt=0,9) (last count: 15)
+* [0.8.0 DOI](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q="doi.org%2F10.5281%2Fzenodo.1001068"&btnG=) (last count: 1)
+* [0.9.1 DOI](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C9&q="doi.org%2F10.5281%2Fzenodo.1332015"&btnG=) (last count: 0)
 
 List of papers that use HARK:
 
-* 
+* ["Consumer Spending During Unemployment: Positive and Normative Implications" by Ganong & Noel (2019) - NBER working paper](https://www.nber.org/papers/w25417)
+* ["Solving Heterogeneous Agent Models in Discrete Time with Many Idiosyncratic States by Perturbation Methods" by Bayer & Leutticke (2018) - CPER discussion paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3222582)
+* ["Sticky Expectations and Consumption Dynamics" by Carroll et al (2018) - NBER working paper](https://www.nber.org/papers/w24377) 
+* ["The Econ-ARK and HARK: Open Source Tools for Computational Economics" by Carroll et al (2018) - SciPy proceedings](http://conference.scipy.org/proceedings/scipy2018/pdfs/carroll_et_al.pdf)
 
 List of papers that cite but do not use HARK:
 
-*
+* ["Liquidity vs. Wealth in Household Debt Obligations: Evidence from Housing Policy in the Great Recession" by Ganong & Noel (2019) - NBER working paper](https://www.nber.org/papers/w24964)
+* ["When Inequality Matters for Macro and Macro Matters for Inequality" by Ahn et al (2017) - NBER Macroeconomics Annual](https://www.journals.uchicago.edu/doi/abs/10.1086/696046)
+* [this book, can't determine which chapter or who it's authored by](https://books.google.com/books?hl=en&lr=&id=pDdbDwAAQBAJ&oi=fnd&pg=PT5&dq="econ-ark"&ots=Y_-HLQ3f8S&sig=W8gQ5NiHudZtgFBGS6LznCB0kqY#v=onepage&q=%22econ-ark%22&f=false) (not counting this yet)
+
+
+Papers found but not included in lists above:
+
+* ["Sticky Expectations and Consumption Dynamics" by Carroll et al (2019)](http://www.econ2.jhu.edu/people/ccarroll/papers/cAndCwithStickyE/) - not published, possibly just an update of the nber.org paper?
+* ["Solving discrete time heterogeneous agent models with aggregate risk and many idiosyncratic states by perturbation" by Bayer & Luetticke (2018)](https://www.wiwi.uni-konstanz.de/typo3temp/secure_downloads/68577/0/8e5d8538487e9998503997c78d81b6e18feff2a7/Bayer_Solving_discrete_time_heterogeneous_agent_models_with_aggregate_risk_and_many_idiosyncratic_states_by_perturbation.pdf) - again, not published, not sure priority compared to previous version
+* ["The effect of debt on default and consumption: Evidence from housing policy in the great recession"  by Ganong & Noel (2019) - unpublished working paper](https://scholar.harvard.edu/files/ganong/files/ganong_noel_housing.pdf) - previous version of the NBER working paper 
+* ["When Inequality Matters for Macro and Macro Matters for Inequality" by Ahn et al (2017) - presentation at 'Macro, Money and International Finance'](https://www.cesifo-group.de/dms/ifodoc/docs/Akad_Conf/CFP_CONF/CFP_CONF_2017/mmi17-Brunnermeier/Paper/mmi17_Wolf0/mmi17_Wolf.pdf) - duplicate and less authoritative version of the NBER Annual Review paper
+* "Fiftieth Anniversary Handbook of the American Farm Economic Association" - published in 1961, so unless HARK has a time travel module...
+* ["Scarred Consumption"](https://static1.squarespace.com/static/5bbd7f9165019f8db3ff3f07/t/5c3e3fa30ebbe8bff0f819f1/1547583402626/Draft_MalmendierShen_04jan2019.pdf) - was returned on the search but I don't see where it cites or uses econ-ark
 
 #### Number of major contributors on Github 
 
@@ -69,6 +89,12 @@ Current total: TBD
 | Course Name  | Institution | Instructor | Term | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | add content  |  add content  |  add content  |  add content  |  add content  | 
+
+To process:
+* https://safe-frankfurt.de/fileadmin/user_upload/editor_common/Events/Chris_Carrol_Syllabus.pdf
+
+Included in syllabus but not taught:
+* http://www.princeton.edu/~moll/ECO521_2016/521_SYLLABUS.pdf
 
 #### Conference talks about HARK
 
