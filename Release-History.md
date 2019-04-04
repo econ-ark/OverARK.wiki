@@ -7,26 +7,17 @@ Steps:
 One time setup steps:
 - [x] get accounts transferred from OTS to us
 - [x] determine appropriate [pre-release tag](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
-- [x] create release notes txt file (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
+- [x] create release notes text file (changes.md) (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
 - <s>work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI</s> (turns out they don't know either - I think we'll be okay ballparking this)
 
 Regular release steps:
 
 - [x] Tag PRs that need release notes
-- [ ] Collect release notes ([see below](https://github.com/econ-ark/OverARK/wiki/Release-History#release-notes-for-release-in-progress-when-ready-copy--paste-to-changesmd)), when finalized add to CHANGES.md
+- [ ] Collect release notes (see below), when finalized add to CHANGES.md
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
 - [ ] If above works, push to regular PuPI
 - [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/)
-
-_Note: we'll have to put a warning on 0.10.dev1 release that the notes don't contain all changes.  I think a fair number of changes have been made over the last ten months through pushing directly to the repo, rather than submitting PRs, and those changes will be very hard to document._
-
-Items for release notes:
-
-*
-
-
-
 
 ### Latest release
 
