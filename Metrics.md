@@ -48,7 +48,7 @@ List of papers that cite but do not use HARK:
 
 * ["Liquidity vs. Wealth in Household Debt Obligations: Evidence from Housing Policy in the Great Recession" by Ganong & Noel (2019) - NBER working paper](https://www.nber.org/papers/w24964)
 * ["When Inequality Matters for Macro and Macro Matters for Inequality" by Ahn et al (2017) - NBER Macroeconomics Annual](https://www.journals.uchicago.edu/doi/abs/10.1086/696046)
-* [this book, can't determine which chapter or who it's authored by](https://books.google.com/books?hl=en&lr=&id=pDdbDwAAQBAJ&oi=fnd&pg=PT5&dq="econ-ark"&ots=Y_-HLQ3f8S&sig=W8gQ5NiHudZtgFBGS6LznCB0kqY#v=onepage&q=%22econ-ark%22&f=false) (not counting this yet)
+* [this book, can't determine which chapter or who it's authored by](https://books.google.com/books?hl=en&lr=&id=pDdbDwAAQBAJ&oi=fnd&pg=PT5&dq="econ-ark"&ots=Y_-HLQ3f8S&sig=W8gQ5NiHudZtgFBGS6LznCB0kqY#v=onepage&q=%22econ-ark%22&f=false) (not counting this yet) (CDC says this is the preceding bullet point - "When Inequality Matters..."
 
 Papers found but not included in lists above:
 
