@@ -13,7 +13,7 @@ One time setup steps:
 Regular release steps:
 
 - [x] Tag PRs that need release notes
-- [ ] Collect release notes (see below) and add to CHANGES.md
+- [ ] Collect release notes ([see below](https://github.com/econ-ark/OverARK/wiki/Release-History#release-notes-for-release-in-progress-when-ready-copy--paste-to-changesmd)), when finalized add to CHANGES.md
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
 - [ ] If above works, push to regular PuPI
@@ -53,9 +53,22 @@ Release Date: 04-0?-2019
 
 #### Major Changes
 
+* Add calcLogSum, calcChoiceProbs, calcLogSumChoiceProbs to HARK.interpolation. ([209](https://github.com/econ-ark/HARK/pull/209), [217](https://github.com/econ-ark/HARK/pull/217))
+* Improve the reporting of various impatience conditions in IndShockConsumerType. ([205](https://github.com/econ-ark/HARK/pull/205))
+* Create tool to produce an example "template" of a REMARK based on SolvingMicroDSOPs. ([176](https://github.com/econ-ark/HARK/pull/176))
+
 #### Minor Changes
 
+* Deleted old files related to "cstwMPCold". ([239](https://github.com/econ-ark/HARK/pull/239))
+* Set numpy floating point error level to ignore. ([238](https://github.com/econ-ark/HARK/pull/238))
+* Fixed miscellaneous imports. ([212](https://github.com/econ-ark/HARK/pull/212), [224](https://github.com/econ-ark/HARK/pull/224), [225](https://github.com/econ-ark/HARK/pull/225))
+* Add basic support for Travis continuous integration testing. ([208](https://github.com/econ-ark/HARK/pull/208))
+* Add SciPy to requirements.txt. ([207](https://github.com/econ-ark/HARK/pull/207))
+* Fix indexing bug in bilinear interpolation. ([194](https://github.com/econ-ark/HARK/pull/194))
+* Introduce parameter nanbool, an optional boolean input for LowerEnvelope (and related classes) to indicate whether to use max/min or nanmax/nanmin. ([193](https://github.com/econ-ark/HARK/pull/193), [236](https://github.com/econ-ark/HARK/pull/236), [237](https://github.com/econ-ark/HARK/pull/237))
+* Update the build process to handle Python 2 and 3 compatibility. ([172](https://github.com/econ-ark/HARK/pull/172))
 * Add MPCnow attribute to ConsGenIncProcessModel. ([170](https://github.com/econ-ark/HARK/pull/170))
+* All standalone demo files have been removed. The content that was in these files can now be found in similarly named Jupyter notebooks in the DEMARK repository. Some of these notebooks are also linked from econ-ark.org.  ([229](https://github.com/econ-ark/HARK/pull/229), [243](https://github.com/econ-ark/HARK/pull/243))
 
 #### Other Notes
 
