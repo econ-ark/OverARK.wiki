@@ -17,7 +17,7 @@ Regular release steps:
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
 - [ ] If above works, push to regular PuPI
-- [ ] Tag release on Github and update release history on this page
+- [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/)
 
 _Note: we'll have to put a warning on 0.10.dev1 release that the notes don't contain all changes.  I think a fair number of changes have been made over the last ten months through pushing directly to the repo, rather than submitting PRs, and those changes will be very hard to document._
 
