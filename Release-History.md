@@ -30,4 +30,4 @@ Items for release notes:
 
 ### Latest release
 
-[0.9.1](https://pypi.org/project/econ-ark/0.9.1/) - July 19th, 2018
+[0.9.1](https://pypi.org/project/econ-ark/0.9.1/) - July 19th, 2018 (least release under only naming schema)
