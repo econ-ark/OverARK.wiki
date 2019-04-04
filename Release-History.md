@@ -1,12 +1,12 @@
 ### Release in progress
 
-**Tag: 0.10.0**
+**Tag: 0.10.dev1**
 
 Steps:
 
 One time setup steps:
 - [x] get accounts transferred from OTS to us
-- [ ] determine appropriate [pre-release tag](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
+- [x] determine appropriate [pre-release tag](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
 - [ ] create release notes txt file (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
 - <s>work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI</s> (turns out they don't know either - I think we'll be okay ballparking this)
 
