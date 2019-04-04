@@ -8,7 +8,7 @@ One time setup steps:
 - [x] get accounts transferred from OTS to us
 - [ ] determine appropriate [pre-release tag](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
 - [ ] create release notes txt file (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
-- [ ] work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI
+- <s>work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI</s> (turns out they don't know either - I think we'll be okay ballparking this)
 
 Regular release steps:
 
