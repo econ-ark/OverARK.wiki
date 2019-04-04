@@ -64,7 +64,7 @@ Point person:
 
 Point person:
 1. Implement automatic testing for pull requests.*
-1. Research best practices for unit testing data-heavy software.*
+1. Research best practices for unit testing compute-heavy software.*
 1. Set up Sphinx auto-updating.* 
 1. Implement release system, accommodate small releases. 
 1. Speed up loading of REMARKs using JupyterHub or alternative.*
