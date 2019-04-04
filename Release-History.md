@@ -12,14 +12,14 @@ One time setup steps:
 
 Regular release steps:
 
-- [x] Tag PRs that need release notes (**Warning:** double-check I got everything once OTS tells us what commit is on PyPI currently)
+- [x] Tag PRs that need release notes
 - [ ] Collect release notes and add to release-notes.txt 
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
 - [ ] If above works, push to regular PuPI
-- [ ] Tag release on Github
+- [ ] Tag release on Github and update release history on this page
 
-_Note: we'll have to put a warning on this release that the notes don't contain all changes.  I think a fair number of changes have been made over the last ten months through pushing directly to the repo, rather than submitting PRs, and those changes will be very hard to document._
+_Note: we'll have to put a warning on 0.10.dev1 release that the notes don't contain all changes.  I think a fair number of changes have been made over the last ten months through pushing directly to the repo, rather than submitting PRs, and those changes will be very hard to document._
 
 Items for release notes:
 
