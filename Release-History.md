@@ -7,12 +7,12 @@ Steps:
 One time setup steps:
 - [x] get accounts transferred from OTS to us
 - [x] determine appropriate [pre-release version name](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
+- [x] label PRs that need release notes and @ their authors
 - [x] create release notes text file (changes.md) (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
 - <s>work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI</s> (turns out they don't know either - I think we'll be okay ballparking this)
 
 Regular release steps:
 
-- [x] Label PRs that need release notes
 - [ ] Collect release notes (see below), when finalized add to CHANGES.md and remove "ready for next release" label
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
