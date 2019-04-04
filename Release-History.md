@@ -13,6 +13,7 @@ One time setup steps:
 
 Regular release steps:
 
+- [ ] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed
 - [ ] Collect release notes (see below), when finalized add to CHANGES.md and remove "ready for next release" label
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
