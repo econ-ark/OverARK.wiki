@@ -1,10 +1,20 @@
-Econ-ARK releases updates biweekly, if changes have been made in the preceding two weeks. Our releases are hosted on [PyPI](https://pypi.org), however we do not update the 'default' release (that is, the release pip installs by default, indicated by the 'stable' tag) nearly so often.  Instead, we aim to update the stable/default release every 3-6 months, depending on demand for new features and our availability to thoroughly test the new stable/default release for bugs and breaking changes.
+Econ-ARK provides development releases biweekly, if changes have been made in the preceding two weeks.  We aim to make [final (non-development)](https://www.python.org/dev/peps/pep-0440/#final-releases) releases every 3-6 months, depending on demand for new features and our availability to thoroughly test the new stable/default release for bugs and breaking changes.
+
+Our releases are [hosted on PyPI](https://pypi.org/project/econ-ark/).
 
 #### Version Numbering
 
-Econ-ARK uses [semantic versioning](https://semver.org) to number our releases.  Semantic versioning uses the format _Major.Minor.Patch._  The current release of HARK is 0.9.1, with the 0 in the "Major" position, indicating that the project as a whole is in its early stages and thus we have a higher likelihood of pushing both intentional and unintentional breaking changes.
+Econ-ARK uses a variation on [semantic versioning](https://semver.org) to number our releases.  Our releases take the form of _Major.Minor_ for regular releases and _Major.Minor.Dev_ for development releases. The 0 in the "Major" position indicates that the project as a whole is in its early stages and thus we have a higher likelihood of pushing both intentional and unintentional breaking changes.  Please reach out to us if you are having trouble using our releases or are confused by our processes.  (Also, please note that our oldest releases do not match this naming schema.)
 
-New features and other significant changes will lead us to increment in the "Minor" position, while patches and very minor changes will lead to increments of the "Patch" position. 
+A typical release order for us looks like:
+
+* 0.4
+* 0.4.dev1
+* 0.4.dev2
+* 0.4.dev3
+* 0.5 <--- contains the changes found in 0.4.dev1, 0.4.dev2, 0.4.dev3
+
+The .dev nomenclature prevents these releases from being installed by default on PyPI.  So a typical user will install 0.4 even while 0.4.dev1 etc are available - once we release 0.5, that will become the release installed by default.
 
 #### Release Notes
 
@@ -17,6 +27,3 @@ All pull requests, immediately after merging, should be given the label "add to 
 #### Odds and Ends 
 
 * All releases after 0.9.1 are [tagged in the HARK Github repository](https://github.com/econ-ark/HARK/tags) using the format `release-$versionNumber`
-
-
-
