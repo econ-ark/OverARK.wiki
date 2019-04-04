@@ -13,7 +13,7 @@ One time setup steps:
 Regular release steps:
 
 - [x] Tag PRs that need release notes
-- [ ] Collect release notes and add to release-notes.txt 
+- [ ] Collect release notes (see below) and add to CHANGES.md
 - [ ] Bump version number in setup.py and README
 - [ ] Package & push to test PyPI 
 - [ ] If above works, push to regular PuPI
