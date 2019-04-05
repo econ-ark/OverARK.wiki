@@ -54,6 +54,7 @@ Release Date: 04-0?-2019
 * Deleted old files related to "cstwMPCold". ([239](https://github.com/econ-ark/HARK/pull/239))
 * Set numpy floating point error level to ignore. ([238](https://github.com/econ-ark/HARK/pull/238))
 * Fixed miscellaneous imports. ([212](https://github.com/econ-ark/HARK/pull/212), [224](https://github.com/econ-ark/HARK/pull/224), [225](https://github.com/econ-ark/HARK/pull/225))
+* Improve the tests of buffer stock model impatience conditions in IndShockConsumerType. ([219](https://github.com/econ-ark/HARK/pull/219))
 * Add basic support for Travis continuous integration testing. ([208](https://github.com/econ-ark/HARK/pull/208))
 * Add SciPy to requirements.txt. ([207](https://github.com/econ-ark/HARK/pull/207))
 * Fix indexing bug in bilinear interpolation. ([194](https://github.com/econ-ark/HARK/pull/194))
