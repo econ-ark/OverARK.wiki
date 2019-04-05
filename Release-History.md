@@ -57,7 +57,6 @@ Release Date: 04-0?-2019
 * Add basic support for Travis continuous integration testing. ([208](https://github.com/econ-ark/HARK/pull/208))
 * Add SciPy to requirements.txt. ([207](https://github.com/econ-ark/HARK/pull/207))
 * Fix indexing bug in bilinear interpolation. ([194](https://github.com/econ-ark/HARK/pull/194))
-* Introduce parameter nanbool, an optional boolean input for LowerEnvelope (and related classes) to indicate whether to use max/min or nanmax/nanmin. ([193](https://github.com/econ-ark/HARK/pull/193), [236](https://github.com/econ-ark/HARK/pull/236), [237](https://github.com/econ-ark/HARK/pull/237))
 * Update the build process to handle Python 2 and 3 compatibility. ([172](https://github.com/econ-ark/HARK/pull/172))
 * Add MPCnow attribute to ConsGenIncProcessModel. ([170](https://github.com/econ-ark/HARK/pull/170))
 * All standalone demo files have been removed. The content that was in these files can now be found in similarly named Jupyter notebooks in the DEMARK repository. Some of these notebooks are also linked from econ-ark.org.  ([229](https://github.com/econ-ark/HARK/pull/229), [243](https://github.com/econ-ark/HARK/pull/243))
