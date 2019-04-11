@@ -15,8 +15,8 @@ Regular release steps:
 
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed
 - [ ] Collect release notes (see below), when finalized add to CHANGES.md and remove "ready for next release" label
-- [ ] Bump version number in setup.py and README
-- [ ] Submit PR to HARK master branch containing the new release, plus changes to setup.py and README
+- [ ] Bump version number in setup.py
+- [ ] Submit PR to HARK master branch containing release notes & changes to setup.py
 - [ ] Package & push to test PyPI 
 - [ ] If above works, push to regular PyPI
 - [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/)
