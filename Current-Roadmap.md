@@ -82,7 +82,7 @@ Participant:
 
 Participant:
 1. Implement automatic testing for pull requests.*  
-1. Research best practices for unit testing data-heavy software.* 
+1. Research best practices for unit testing compute-heavy software.* 
 1. Get coverage of key HARK functions.*  
 1. Integrate PKM’s tools.* 
 1. Add features to HARK re: risky investments and housing choice.
