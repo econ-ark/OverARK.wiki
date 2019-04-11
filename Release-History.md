@@ -45,12 +45,15 @@ Release Date: 04-0?-2019
 
 #### Major Changes
 
+* Parameters of ConsAggShockModel.CobbDouglasEconomy.updateAFunc and ConsAggShockModel.CobbDouglasMarkovEconomy.updateAFunc that govern damping and the number of discarded 'burn-in' periods were previously hardcoded, now proper instance-level parameters. ([244](https://github.com/econ-ark/HARK/pull/244))
+* Improve accuracy and performance of functions for evaluating the integrated value function and conditional choice probabilities for models with extreme value type I taste shocks. ([242](https://github.com/econ-ark/HARK/pull/242))
 * Add calcLogSum, calcChoiceProbs, calcLogSumChoiceProbs to HARK.interpolation. ([209](https://github.com/econ-ark/HARK/pull/209), [217](https://github.com/econ-ark/HARK/pull/217))
 * Improve the reporting of various impatience conditions in IndShockConsumerType. ([205](https://github.com/econ-ark/HARK/pull/205))
 * Create tool to produce an example "template" of a REMARK based on SolvingMicroDSOPs. ([176](https://github.com/econ-ark/HARK/pull/176))
 
 #### Minor Changes
 
+* Moved old utilities tests. ([245](https://github.com/econ-ark/HARK/pull/245)
 * Deleted old files related to "cstwMPCold". ([239](https://github.com/econ-ark/HARK/pull/239))
 * Set numpy floating point error level to ignore. ([238](https://github.com/econ-ark/HARK/pull/238))
 * Fixed miscellaneous imports. ([212](https://github.com/econ-ark/HARK/pull/212), [224](https://github.com/econ-ark/HARK/pull/224), [225](https://github.com/econ-ark/HARK/pull/225))
