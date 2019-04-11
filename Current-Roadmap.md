@@ -7,7 +7,7 @@ End Date: May 31st 2019
 
 ### Improve testing
 1. Implement automatic testing for pull requests.*  [SGM, PKM]
-1. Research best practices for unit testing data-heavy software.*   [SGM,  PKM]
+1. Research best practices for unit testing compute-heavy software.*   [SGM,  PKM]
 1. Get coverage of key HARK functions.*  [CDC, MNW, PKM]
 
 ### Improve documentation
