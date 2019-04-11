@@ -53,7 +53,7 @@ Release Date: 04-0?-2019
 
 #### Minor Changes
 
-* Moved old utilities tests. ([245](https://github.com/econ-ark/HARK/pull/245)
+* Moved old utilities tests. ([245](https://github.com/econ-ark/HARK/pull/245))
 * Deleted old files related to "cstwMPCold". ([239](https://github.com/econ-ark/HARK/pull/239))
 * Set numpy floating point error level to ignore. ([238](https://github.com/econ-ark/HARK/pull/238))
 * Fixed miscellaneous imports. ([212](https://github.com/econ-ark/HARK/pull/212), [224](https://github.com/econ-ark/HARK/pull/224), [225](https://github.com/econ-ark/HARK/pull/225))
