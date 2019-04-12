@@ -4,17 +4,17 @@ Our releases are [hosted on PyPI](https://pypi.org/project/econ-ark/).
 
 #### Version Numbering
 
-Econ-ARK uses a variation on [semantic versioning](https://semver.org) to number our releases.  Our releases take the form of _Major.Minor_ for regular releases and _Major.Minor.Dev_ for development releases. The 0 in the "Major" position indicates that the project as a whole is in its early stages and thus we have a higher likelihood of pushing both intentional and unintentional breaking changes.  Please reach out to us if you are having trouble using our releases or are confused by our processes.  (Also, please note that our oldest releases do not match this naming schema.)
+Econ-ARK uses a variation on [semantic versioning](https://semver.org) to number our releases.  Our releases take the form of _Major.Minor_ for regular releases and _Major.Minor.Patch.Dev_ for development releases. The 0 in the "Major" position indicates that the project as a whole is in its early stages and thus we have a higher likelihood of pushing both intentional and unintentional breaking changes.  Please reach out to us if you are having trouble using our releases or are confused by our processes.  (Also, please note that our oldest releases do not match this naming schema.)
 
 A typical release order for us looks like:
 
-* 0.4
-* 0.4.dev1
-* 0.4.dev2
-* 0.4.dev3
-* 0.5 <--- contains the changes found in 0.4.dev1, 0.4.dev2, 0.4.dev3
+* 0.4.0
+* 0.4.0.dev1
+* 0.4.0.dev2
+* 0.4.0.dev3
+* 0.5 <--- contains the changes found in 0.4.0.dev1, 0.4.0.dev2, 0.4.0.dev3
 
-The .dev nomenclature prevents these releases from being installed by default on PyPI.  So a typical user will install 0.4 even while 0.4.dev1 etc are available - once we release 0.5, that will become the release installed by default.
+The .dev nomenclature prevents these releases from being installed by default on PyPI.  So a typical user will install 0.4.0 even while 0.4.0.dev1 etc are available - once we release 0.5, that will become the release installed by default.
 
 #### Release Notes
 
@@ -26,4 +26,4 @@ All pull requests, immediately after merging, should be given the label "add to 
 
 #### Odds and Ends 
 
-* All releases after 0.9.1 are [tagged in the HARK Github repository](https://github.com/econ-ark/HARK/tags) using the format `release-$versionNumber`
+* In addition to being uploaded to PyPI, all releases after 0.9.1 are available through [HARK's github releases page](https://github.com/econ-ark/HARK/releases/) and are tagged with their release name, for example `0.10.0.dev1`.
