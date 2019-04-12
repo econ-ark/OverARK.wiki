@@ -31,7 +31,6 @@ HARK
 Version 0.10.dev1  
 Release Notes  
 
-
 # Introduction
 
 This document contains the release notes for the 0.10.dev1 version of HARK. HARK aims to produce an open source repository of highly modular, easily interoperable code for solving, simulating, and estimating dynamic economic models with heterogeneous agents.
@@ -71,5 +70,3 @@ Release Date: 04-0?-2019
 
 * This release represents a change in the naming schema of our releases from *Major.Minor.Patch* to *Major.Minor.Dev*.  This new nomenclature prevents PyPI from installing our pre-releases/dev versions by default.
 * Not all changes from 0.9.1 may be listed in these release notes.  If you are having trouble addressing a breaking change, please reach out to us.
-
-
