@@ -9,29 +9,31 @@ Latest development release: none
 
 Regular release steps:
 
-- [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed
-- [x] Collect release notes (see below), when finalized add to CHANGES.md and remove "ready for next release" label
-- [x] Bump version number in setup.py
-- [x] Submit PR to HARK master branch containing release notes & changes to setup.py
-- [x] Package & push to test PyPI 
-- [ ] If above works, push to regular PyPI
-- [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/)
+- [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
+- [x] Collect release notes (see below), when finalized add to CHANGES.md.
+- [x] Bump version number in setup.py.
+- [x] Submit PR to HARK master branch containing release notes & changes to setup.py.
+- [x] Package with `python setup.py sdist`
+- [x] Push to test PyPI & test: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [x] If above works, push to regular PyPI: `twine upload dist/*`
+- [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
+- [ ] Remove "ready for next release" labels.
 
-### Release Notes for release in progress (when ready, copy & paste to changes.md)
+### Release Notes for release in progress (0.10.0.dev1)
 
 HARK  
-Version 0.10.dev1  
+Version 0.10.0.dev1  
 Release Notes  
 
 # Introduction
 
-This document contains the release notes for the 0.10.dev1 version of HARK. HARK aims to produce an open source repository of highly modular, easily interoperable code for solving, simulating, and estimating dynamic economic models with heterogeneous agents.
+This document contains the release notes for the 0.10.0.dev1 version of HARK. HARK aims to produce an open source repository of highly modular, easily interoperable code for solving, simulating, and estimating dynamic economic models with heterogeneous agents.
 
 For more information on HARK, see [our Github organization](https://github.com/econ-ark).
 
 ## Changes
 
-### 0.10.dev1
+### 0.10.0.dev1
 
 Release Date: 04-12-2019
 
@@ -41,7 +43,6 @@ Release Date: 04-12-2019
 * Parameters of ConsAggShockModel.CobbDouglasEconomy.updateAFunc and ConsAggShockModel.CobbDouglasMarkovEconomy.updateAFunc that govern damping and the number of discarded 'burn-in' periods were previously hardcoded, now proper instance-level parameters. ([244](https://github.com/econ-ark/HARK/pull/244))
 * Improve accuracy and performance of functions for evaluating the integrated value function and conditional choice probabilities for models with extreme value type I taste shocks. ([242](https://github.com/econ-ark/HARK/pull/242))
 * Add calcLogSum, calcChoiceProbs, calcLogSumChoiceProbs to HARK.interpolation. ([209](https://github.com/econ-ark/HARK/pull/209), [217](https://github.com/econ-ark/HARK/pull/217))
-* Improve the reporting of various impatience conditions in IndShockConsumerType. ([205](https://github.com/econ-ark/HARK/pull/205))
 * Create tool to produce an example "template" of a REMARK based on SolvingMicroDSOPs. ([176](https://github.com/econ-ark/HARK/pull/176))
 
 #### Minor Changes
@@ -60,5 +61,4 @@ Release Date: 04-12-2019
 
 #### Other Notes
 
-* This release represents a change in the naming schema of our releases from *Major.Minor.Patch* to *Major.Minor.Dev*.  This new nomenclature prevents PyPI from installing our pre-releases/dev versions by default.
 * Not all changes from 0.9.1 may be listed in these release notes.  If you are having trouble addressing a breaking change, please reach out to us.
