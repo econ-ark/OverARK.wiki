@@ -41,7 +41,7 @@ For more information on HARK, see [our Github organization](https://github.com/e
 
 ### 0.10.dev1
 
-Release Date: 04-0?-2019
+Release Date: 04-12-2019
 
 #### Major Changes
 
