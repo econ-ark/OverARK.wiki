@@ -1,29 +1,21 @@
+### Release History
+
+Latest stable release: [0.9.1](https://pypi.org/project/econ-ark/0.9.1/) - July 19th, 2018
+Latest development release: none
+
 ### Release in progress
 
-**Tag: 0.10.dev1**
-
-Steps:
-
-One time setup steps:
-- [x] get accounts transferred from OTS to us
-- [x] determine appropriate [pre-release version name](https://packaging.python.org/guides/distributing-packages-using-setuptools/?highlight=release%20notes#pre-release-versioning)
-- [x] label PRs that need release notes and @ their authors
-- [x] create release notes text file (changes.md) (see [instructions](http://openmdao.org/twodocs/versions/latest/other/repo_guide/release_process.html))
-- <s>work with OTS to determine which exactly which commit corresponds to 0.9.1 on PyPI</s> (turns out they don't know either - I think we'll be okay ballparking this)
+**Tag: 0.10.0.dev1**
 
 Regular release steps:
 
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed
-- [ ] Collect release notes (see below), when finalized add to CHANGES.md and remove "ready for next release" label
-- [ ] Bump version number in setup.py
-- [ ] Submit PR to HARK master branch containing release notes & changes to setup.py
-- [ ] Package & push to test PyPI 
+- [x] Collect release notes (see below), when finalized add to CHANGES.md and remove "ready for next release" label
+- [x] Bump version number in setup.py
+- [x] Submit PR to HARK master branch containing release notes & changes to setup.py
+- [x] Package & push to test PyPI 
 - [ ] If above works, push to regular PyPI
 - [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/)
-
-### Latest release
-
-[0.9.1](https://pypi.org/project/econ-ark/0.9.1/) - July 19th, 2018 (last release under old naming schema)
 
 ### Release Notes for release in progress (when ready, copy & paste to changes.md)
 
