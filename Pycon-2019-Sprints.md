@@ -1,0 +1,23 @@
+### Welcome
+
+Hi, and thank you for sprinting with us!  We're so happy to have your help.
+
+Hopefully you've already met Shauna, who is the in person lead for the event.  If not, please come say hi!  The other two project leads are Chris and Matt, who will be participating remotely.  You can communicate with them through the NumFocus Slack [[note: link or find alternative]()].
+
+To get started, try installing our project using the instructions in [our quickstart guide](https://github.com/econ-ark/HARK#ii-quick-start-guide).  We hope they'll work flawlessly but if they don't, please let us know and together we can update our installation process and documentation, which is a fantastic contribution in its own right.
+
+### Tasks
+
+Once you've got the project installed, you can start addressing one of our open issues.  If you start working on one please leave a comment on it so we don't have multiple people working on the same thing without realizing it.  Here's a list of tasks:
+
+* Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [Issue #3 in OverArk](https://github.com/econ-ark/OverARK/issues/3)
+* Find a way to import only the needed parts of Latex for our Jupyter Notebooks: related to [this issue](https://github.com/econ-ark/OverARK/issues/5) but we need a clearer explanation for a newcomer, that's overwhelming as is.
+* Pair with a core contributor to locally suppress warnings. [#247](https://github.com/econ-ark/HARK/issues/247), possibly related [#130](https://github.com/econ-ark/HARK/issues/130)
+* Implement linting and help us pass our linting tests. [https://github.com/econ-ark/HARK/issues/171](#171) - but note this isn't quite ready for newcomers, we need to make some high-level approach decisions.
+* Add attribute `__version__` to module [#221](https://github.com/econ-ark/HARK/issues/221).
+* [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - not sure if this is a good task for people to work on
+
+Here are a couple of tasks that might be a good fit if you have a background in stats and/or economics:
+
+* https://github.com/econ-ark/HARK/issues/120
+* https://github.com/econ-ark/HARK/issues/49
