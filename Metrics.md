@@ -6,8 +6,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | Crucial  | Outputs  | Papers that use HARK | 4  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |
 | Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |
-| Crucial  | Outputs  | Number of REMARKs | 8  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | no | 
-| Crucial | Online Activity | Major contributors| tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes |
+| Crucial  | Outputs  | Number of REMARKs | 8  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 
+| Crucial | Online Activity | Major contributors| 9 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
 | Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) | no |
@@ -79,10 +79,20 @@ Forms of "major contribution":
 * adding at least three smaller tools or solvers
 * significantly increasing test coverage (> 5%)
 * significantly improving documentation (sustained documentation help over time)
+* contributing to the organization, structure, and/or strategic vision of the project
 
-List of major contributors:
+List of major contributors (in alphabetical order):
 
-* 
+* Chris Carroll
+* Edmund Crawley
+* Shauna Gordon-McKeon
+* Sumana Harihareswara
+* Jackie Kazil
+* David Lowe
+* Patrick Mogensen
+* Nathan Palmer
+* Matt White
+* Open Tech Strategies
 
 #### Number of grants
 
