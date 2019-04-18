@@ -17,6 +17,11 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 - [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
 - [x] Remove "ready for next release" labels.
 
+Methods to test a release works:
+- install new package and run unit tests
+- install new package and run: `>>> import HARK.simulation >>> HARK.simulation.drawBernoulli(5)`
+- change import in a remark and see if results change or errors are introduced
+
 ### Release Notes for release in progress (0.10.0.dev2)
 
 ### 0.10.0.dev2
