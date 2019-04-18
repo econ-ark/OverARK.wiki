@@ -67,7 +67,7 @@ The process for newly added REMARKs is outlined [here](https://github.com/econ-a
 
 #### Number of major contributors
 
-Current total: TBD
+Current total: 9
 
 Defining what one means by "major contribution" is never an easy task.  Often we end up overvaluing the most legible and track-able contributions.  The list below is only an initial attempt at definition, and the numerical values provided merely a ballpark figure.  
 
@@ -88,7 +88,7 @@ List of major contributors (in alphabetical order):
 * Shauna Gordon-McKeon
 * Sumana Harihareswara
 * Jackie Kazil
-* David Lowe
+* David Low
 * Patrick Mogensen
 * Nathan Palmer
 * Matt White
