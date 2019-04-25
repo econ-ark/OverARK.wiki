@@ -17,4 +17,4 @@ Once you've got the project installed, you can start addressing one of our open 
 * [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - not sure if this is a good task for people to work on {CDC edit/prep}
 * https://github.com/econ-ark/HARK/issues/120 {CDC will edit/prep} [requires basic math/stats background]
 * Adding new unit tests, pairing with remote core team member {SGM edit/prep}
-
+* Moving over [old unit tests](https://github.com/econ-ark/HARK/issues/246) - possibly, {PRM/CDC will prep}
