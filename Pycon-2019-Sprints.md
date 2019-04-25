@@ -19,7 +19,7 @@ _Tasks still to prep_
 
 * Find a way to import only the needed parts of Latex for our Jupyter Notebooks: related to [this issue](https://github.com/econ-ark/OverARK/issues/5) but we need a clearer explanation for a newcomer, that's overwhelming as is. {CDC will edit/prep}
 * Implement linting and help us pass our linting tests. [#171](https://github.com/econ-ark/HARK/issues/171) - but note this isn't quite ready for newcomers, we need to make some high-level approach decisions. {SGM will edit/prep, and set up linting}
-* [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - not sure if this is a good task for people to work on {CDC edit/prep}
+* [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - A great issue for someone with experience configuring AWS or Google Cloud VM's but not much economics background <!-- Is there a way other than a kludgy comment like this to indicate that I've completed a task? -- CDC -->
 * https://github.com/econ-ark/HARK/issues/120 {CDC will edit/prep} [requires basic math/stats background]
 * Moving over [old unit tests](https://github.com/econ-ark/HARK/issues/246) - possibly, {PRM/CDC will prep}
 * Make ??? more pythonic [#228](https://github.com/econ-ark/HARK/issues/228) - {NMW will edit/prep}
