@@ -10,11 +10,14 @@ To get started, try installing our project using the instructions in [our quicks
 
 Once you've got the project installed, you can start addressing one of our open issues.  If you start working on one please leave a comment on it so we don't have multiple people working on the same thing without realizing it.  Here's a list of tasks:
 
-* Test out our installation instructions on your machine: [OverArk 28](https://github.com/econ-ark/OverARK/issues/28)
-* Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [Issue #3 in OverArk](https://github.com/econ-ark/OverARK/issues/3) {SGM will edit/prep}
+* Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).  No experience necessary.
+* Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [OverArk #3](https://github.com/econ-ark/OverARK/issues/3).  Experience with ReadTheDocs helpful but not necessary.
+* Add attribute `__version__` to module: [Hark #221](https://github.com/econ-ark/HARK/issues/221). No experience necessary, should be quick.
+
+_Tasks still to prep_
+
 * Find a way to import only the needed parts of Latex for our Jupyter Notebooks: related to [this issue](https://github.com/econ-ark/OverARK/issues/5) but we need a clearer explanation for a newcomer, that's overwhelming as is. {CDC will edit/prep}
 * Implement linting and help us pass our linting tests. [#171](https://github.com/econ-ark/HARK/issues/171) - but note this isn't quite ready for newcomers, we need to make some high-level approach decisions. {SGM will edit/prep, and set up linting}
-* Add attribute `__version__` to module [#221](https://github.com/econ-ark/HARK/issues/221). {All set}
 * [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - not sure if this is a good task for people to work on {CDC edit/prep}
 * https://github.com/econ-ark/HARK/issues/120 {CDC will edit/prep} [requires basic math/stats background]
 * Adding new unit tests, pairing with remote core team member {SGM edit/prep}
