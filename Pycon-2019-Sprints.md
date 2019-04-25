@@ -12,8 +12,7 @@ Once you've got the project installed, you can start addressing one of our open 
 
 * Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [Issue #3 in OverArk](https://github.com/econ-ark/OverARK/issues/3)
 * Find a way to import only the needed parts of Latex for our Jupyter Notebooks: related to [this issue](https://github.com/econ-ark/OverARK/issues/5) but we need a clearer explanation for a newcomer, that's overwhelming as is.
-* Pair with a core contributor to locally suppress warnings. [#247](https://github.com/econ-ark/HARK/issues/247), possibly related [#130](https://github.com/econ-ark/HARK/issues/130)
-* Implement linting and help us pass our linting tests. [https://github.com/econ-ark/HARK/issues/171](#171) - but note this isn't quite ready for newcomers, we need to make some high-level approach decisions.
+* Implement linting and help us pass our linting tests. [#171](https://github.com/econ-ark/HARK/issues/171) - but note this isn't quite ready for newcomers, we need to make some high-level approach decisions.
 * Add attribute `__version__` to module [#221](https://github.com/econ-ark/HARK/issues/221).
 * [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - not sure if this is a good task for people to work on
 
