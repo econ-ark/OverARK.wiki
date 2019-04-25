@@ -15,7 +15,6 @@ Once you've got the project installed, you can start addressing one of our open 
 * Implement linting and help us pass our linting tests. [#171](https://github.com/econ-ark/HARK/issues/171) - but note this isn't quite ready for newcomers, we need to make some high-level approach decisions. {SGM will edit/prep, and set up linting}
 * Add attribute `__version__` to module [#221](https://github.com/econ-ark/HARK/issues/221). {All set}
 * [HARK must be used in a graphical environment?](https://github.com/econ-ark/HARK/issues/199) - not sure if this is a good task for people to work on {CDC edit/prep}
+* https://github.com/econ-ark/HARK/issues/120 {CDC will edit/prep} [requires basic math/stats background]
+* Adding new unit tests, pairing with remote core team member {SGM edit/prep}
 
-Here are a couple of tasks that might be a good fit if you have a background in stats and/or economics:
-
-* https://github.com/econ-ark/HARK/issues/120 {CDC will edit/prep}
