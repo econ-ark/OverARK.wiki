@@ -19,3 +19,4 @@ Once you've got the project installed, you can start addressing one of our open 
 * Adding new unit tests, pairing with remote core team member {SGM edit/prep}
 * Moving over [old unit tests](https://github.com/econ-ark/HARK/issues/246) - possibly, {PRM/CDC will prep}
 * Make ??? more pythonic [#228](https://github.com/econ-ark/HARK/issues/228) - {NMW will edit/prep}
+* https://github.com/econ-ark/HARK/issues/103 - need masters in economics
