@@ -2,7 +2,7 @@
 
 Hi, and thank you for sprinting with us!  We're so happy to have your help.
 
-Hopefully you've already met Shauna, who is the in person lead for the event.  If not, please come say hi!  The other two project leads are Chris and Matt, who will be participating remotely.  You can communicate with them through the NumFocus Slack [[note: link or find alternative]()].
+Hopefully you've already met Shauna, who is the in person lead for the event.  If not, please come say hi!  The other two project leads are Chris and Matt, who will be participating remotely.  To talk with them, please join us in our [EconArk Slack](https://econark.slack.com/) by [signing up here](https://join.slack.com/t/econark/shared_invite/enQtNjIyNjAyMDM0MDM4LTJlMGYxY2ViM2QwOGMwN2ZkZmUxZTk4M2EyNjU0MmIxNTNhNzFlNTdjODgwMWVhMTk3MzFmOGJlZDQ4OTFhYmY).  
 
 To get started, try installing our project using the instructions in [our quickstart guide](https://github.com/econ-ark/HARK#ii-quick-start-guide).  We hope they'll work flawlessly but if they don't, please let us know and together we can update our installation process and documentation, which is a fantastic contribution in its own right.
 
