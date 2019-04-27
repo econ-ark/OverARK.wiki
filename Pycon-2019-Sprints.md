@@ -11,6 +11,7 @@ To get started, try installing our project using the instructions in [our quicks
 Once you've got the project installed, you can start addressing one of our open issues.  If you start working on one please leave a comment on it so we don't have multiple people working on the same thing without realizing it.  Here's a list of tasks:
 
 * Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).  No experience necessary.
+* Help fix stylistic issues with Flake8: [Hark #262](https://github.com/econ-ark/HARK/issues/262).  No experience necessary.
 * Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [OverArk #3](https://github.com/econ-ark/OverARK/issues/3).  Experience with ReadTheDocs helpful but not necessary.
 * Add attribute `__version__` to module: [Hark #221](https://github.com/econ-ark/HARK/issues/221). No experience necessary, should be quick.
 * Help us expand our unit test coverage: [Overark #18](https://github.com/econ-ark/OverARK/issues/18).  Involves pairing with remote team member, should have some experience writing unit tests.
