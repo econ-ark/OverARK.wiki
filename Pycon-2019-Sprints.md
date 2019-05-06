@@ -11,18 +11,18 @@ To get started, try installing our project using the instructions in [our quicks
 Once you've got the project installed, you can start addressing one of our open issues.  If you start working on one please leave a comment on it so we don't have multiple people working on the same thing without realizing it.  Here's a list of tasks:
 
 * Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).  No experience necessary.
-* Help fix stylistic issues with Flake8: [Hark #262](https://github.com/econ-ark/HARK/issues/262).  No experience necessary.
+* Help fix stylistic issues with Flake8: [HARK #262](https://github.com/econ-ark/HARK/issues/262).  No experience necessary.
 * Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [OverArk #3](https://github.com/econ-ark/OverARK/issues/3).  Experience with ReadTheDocs helpful but not necessary.
-* Add attribute `__version__` to module: [Hark #221](https://github.com/econ-ark/HARK/issues/221). No experience necessary, should be quick.
-* Help us expand our unit test coverage: [Overark #18](https://github.com/econ-ark/OverARK/issues/18).  Involves pairing with remote team member, should have some experience writing unit tests.
-* Help us automatically run jupyter notebooks as part of our test coverage: [Overark #29](https://github.com/econ-ark/OverARK/issues/29).  Experience with Travis/CI needed.
+* Add attribute `__version__` to module: [HARK #221](https://github.com/econ-ark/HARK/issues/221). No experience necessary, should be quick.
+* Help us expand our unit test coverage: [OverArk #18](https://github.com/econ-ark/OverARK/issues/18).  Involves pairing with remote team member, should have some experience writing unit tests.
+* Help us automatically run jupyter notebooks as part of our test coverage: [OverArk #29](https://github.com/econ-ark/OverARK/issues/29).  Experience with Travis/CI needed.
 * Help us determine how to use HARK's graphical capabilities in a VM and/or help us save graphics without viewing them. [HARK #199](https://github.com/econ-ark/HARK/issues/199). Experience configuring configuring AWS or Google Cloud VMs needed.
-* Add type checks for some of our classes: [Hark #190](https://github.com/econ-ark/HARK/issues/190).  Understanding of type checking helpful but not necessary.
+* Add type checks for some of our classes: [HARK #190](https://github.com/econ-ark/HARK/issues/190).  Understanding of type checking helpful but not necessary.
+* Make the __init__ methods in a family of classes more Pythonic by eliminating repetitive code that merely stores arguments as attributes: [HARK #228](https://github.com/econ-ark/HARK/issues/228)
+* Correctly represent a kinked function with a piecewise cubic interpolator.  Graduate-level economics background helpful to understand what's going on, but probably not required. [HARK #103](https://github.com/econ-ark/HARK/issues/103)
 
 _Tasks still to prep_
 
 * Find a way to import only the needed parts of Latex for our Jupyter Notebooks: related to [this issue](https://github.com/econ-ark/OverARK/issues/5) but we need a clearer explanation for a newcomer, that's overwhelming as is. {CDC will edit/prep}
 * https://github.com/econ-ark/HARK/issues/120 {CDC will edit/prep} [requires basic math/stats background]
 * Moving over [old unit tests -hark #246](https://github.com/econ-ark/HARK/issues/246) - possibly, {PRM/CDC will prep}
-* Make ??? more pythonic [#228](https://github.com/econ-ark/HARK/issues/228) - {NMW will edit/prep}
-* https://github.com/econ-ark/HARK/issues/103 - need masters in economics
