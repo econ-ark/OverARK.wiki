@@ -13,13 +13,16 @@ Once you've got the project installed, you can start addressing one of our open 
 * Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).  No experience necessary.
 * Help fix stylistic issues with Flake8: [HARK #262](https://github.com/econ-ark/HARK/issues/262).  No experience necessary.
 * Move our documentation into its own repo and set it up on ReadTheDocs with auto-updating: [OverArk #3](https://github.com/econ-ark/OverARK/issues/3).  Experience with ReadTheDocs helpful but not necessary.
-* DONE Add attribute `__version__` to module: [HARK #221](https://github.com/econ-ark/HARK/issues/221). No experience necessary, should be quick.
 * Help us expand our unit test coverage: [OverArk #18](https://github.com/econ-ark/OverARK/issues/18).  Involves pairing with remote team member, should have some experience writing unit tests.
 * Help us automatically run jupyter notebooks as part of our test coverage: [OverArk #29](https://github.com/econ-ark/OverARK/issues/29).  Experience with Travis/CI needed.
 * Help us determine how to use HARK's graphical capabilities in a VM and/or help us save graphics without viewing them. [HARK #199](https://github.com/econ-ark/HARK/issues/199). Experience configuring configuring AWS or Google Cloud VMs needed.
 * Add type checks for some of our classes: [HARK #190](https://github.com/econ-ark/HARK/issues/190).  Understanding of type checking helpful but not necessary.
 * Make the __init__ methods in a family of classes more Pythonic by eliminating repetitive code that merely stores arguments as attributes: [HARK #228](https://github.com/econ-ark/HARK/issues/228)
 * Correctly represent a kinked function with a piecewise cubic interpolator.  Graduate-level economics background helpful to understand what's going on, but probably not required. [HARK #103](https://github.com/econ-ark/HARK/issues/103)
+
+_Finished tasks!_
+
+* ~~Add attribute `__version__` to module: [HARK #221](https://github.com/econ-ark/HARK/issues/221). No experience necessary, should be quick.~~
 
 _Tasks still to prep_
 
