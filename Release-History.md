@@ -15,6 +15,7 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 - [x] Push to test PyPI & test: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 - [x] If above works, push to regular PyPI: `twine upload dist/*`
 - [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
+- [x] Create branch from tagged version, delete previous release branches if needed.
 - [x] Remove "ready for next release" labels.
 
 Methods to test a release works:
