@@ -1,22 +1,22 @@
 ### Release History
 
 * Latest stable release: [0.9.1](https://pypi.org/project/econ-ark/0.9.1/) - July 19th, 2018
-* Latest development release: [0.10.0.dev2](https://pypi.org/project/econ-ark/0.10.0.dev2/) - April 18th, 2019
+* Latest development release: [0.10.0.dev2](https://pypi.org/project/econ-ark/0.10.0.dev3/) - May 18th, 2019
 
 See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 
 ### Steps for creating a new release
 
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
-- [ ] Collect release notes (see below), when finalized add to CHANGES.md.
-- [ ] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
-- [ ] Submit PR to HARK master branch containing release notes & changes to setup.py.
-- [ ] Package with `python setup.py sdist`
-- [ ] Push to test PyPI & test: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
-- [ ] If above works, push to regular PyPI: `twine upload dist/*`
-- [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
-- [ ] Create branch from tagged version, delete previous release branches if needed.
-- [ ] Remove "ready for next release" labels.
+- [x] Collect release notes (see below), when finalized add to CHANGES.md.
+- [x] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
+- [x] Submit PR to HARK master branch containing release notes & changes to setup.py.
+- [x] Package with `python setup.py sdist`
+- [x] Push to test PyPI & test: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [x] If above works, push to regular PyPI: `twine upload dist/*`
+- [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
+- [x] Create branch from tagged version, delete previous release branches if needed.
+- [x] Remove "ready for next release" labels.
 
 Methods to test a release works:
 - install new package and run unit tests
