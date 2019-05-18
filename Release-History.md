@@ -23,7 +23,7 @@ Methods to test a release works:
 - install new package and run: `>>> import HARK.simulation >>> HARK.simulation.drawBernoulli(5)`
 - change import in a remark and see if results change or errors are introduced
 
-### Release Notes for release in progress (0.10.0.dev2)
+### Release Notes for release in progress (0.10.0.dev3)
 
 ### 0.10.0.dev3
 
