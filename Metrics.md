@@ -18,6 +18,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
 | Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) | no |
 | Significant | Online Activity | Forks on Github | 65| [link](https://github.com/econ-ark/HARK/network/members) | yes |
+| Significant | Online Activity | Total contributors | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |
 | Significant | Online Activity | Issues submitted on Github | 130 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
 | Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |
 | Significant | Online Activity | PRs submitted on Github | 161 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
@@ -148,6 +149,24 @@ Current total: TBD
 #### Pip & Conda Installations
 
 Current total: TBD
+
+#### Github total contributors
+
+Current total: 33 (checked 5/22/2019)
+
+The following script gets a list of unique pull request submitters:
+
+    from github3 import login
+    gh = login($username, password='$password')
+    hark = gh.repository(owner='econ-ark', repository='HARK')
+    unique_authors = set([])
+    for pull in hark.pull_requests(state="all"):
+      unique_authors.add(pull.user.login)
+    print(unique_authors)
+
+This returns the following list, which I have edited lightly for known non-human/duplicate accounts:
+
+'iworld1991', 'MridulS', 'pavelsolis', 'jackiekazil', 'hameerabbasi', 'gerottoluca', 'pkofod', 'npalmer-professional', 'akaufman10', 'jkoosak1', 'tanyaschlusser', 'mnwhite', 'shaunagm', 'ccutsail', 'jasonaowen', 'brainwane', 'llorracc', 'Yeabin', 'TimMunday', 'DrDrij', 'emmakalish', 'shujaatkhan', 'dclow', 'ganong123',  'jvasile', 'derinaksit', 'rsaavy', 'StephenSchroeder', 'zhangtl09', 'aawalker9', 'edmundcrawley', 'mgerring', 'keithblaha'
 
 #### Github issues & PRs
 
