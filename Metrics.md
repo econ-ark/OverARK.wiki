@@ -10,7 +10,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial | Online Activity | Major contributors| 9 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
-| Significant | Outputs |  Courses that teach HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) | no |
+| Significant | Outputs |  Courses that teach HARK | 1 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |
 | Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | no |
 | Significant  | Outputs  | Number of DEMARKs | tbd  | link  |  no |
 | Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | no |
@@ -114,10 +114,7 @@ Current total: TBD
 
 | Course Name  | Institution | Instructor | Term | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| add content  |  add content  |  add content  |  add content  |  add content  | 
-
-To process:
-* https://safe-frankfurt.de/fileadmin/user_upload/editor_common/Events/Chris_Carrol_Syllabus.pdf
+| Hands-On Heterogeneous Agent Macroeconomics |  Goethe University and SAFE (Sustainable Architecture for Finance in Europe)  |  Chris Carroll, Matt White  |  May 2018 (minicourse)  |  [syllabus](https://safe-frankfurt.de/fileadmin/user_upload/editor_common/Events/Chris_Carrol_Syllabus.pdf)  | 
 
 Included in syllabus but not taught:
 * http://www.princeton.edu/~moll/ECO521_2016/521_SYLLABUS.pdf
