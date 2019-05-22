@@ -17,8 +17,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | no |
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
 | Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) | no |
-| Significant | Online Activity | Forks on Github | 65| [link](https://github.com/econ-ark/HARK/network/members) | yes |
-| Significant | Online Activity | Total contributors | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |
+| Significant | Online Activity | Forks on Github | 76 | [link](https://github.com/econ-ark/HARK/network/members) | yes |
+| Significant | Online Activity | Total contributors to HARK repository | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |
 | Significant | Online Activity | Issues submitted on Github | 130 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
 | Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |
 | Significant | Online Activity | PRs submitted on Github | 161 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
