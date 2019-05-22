@@ -16,7 +16,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | no |
 | Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | no |
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
-| Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) | no |
+| Significant | Online Activity | Pip installations | 13456 | [link](https://pepy.tech/project/econ-ark) | yes |
+| Significant | Online Activity | Conda installations | tbd | link | no |
 | Significant | Online Activity | Forks on Github | 76 | [link](https://github.com/econ-ark/HARK/network/members) | yes |
 | Significant | Online Activity | Total contributors to HARK repository | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |
 | Significant | Online Activity | Issues submitted on Github | 130 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
@@ -143,10 +144,6 @@ Current total: TBD
 Current total: TBD
 
 #### MyBinder Usage
-
-Current total: TBD
-
-#### Pip & Conda Installations
 
 Current total: TBD
 
