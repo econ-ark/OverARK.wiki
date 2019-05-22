@@ -18,9 +18,9 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
 | Significant | Online Activity | Installations | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#pip--conda-installations) | no |
 | Significant | Online Activity | Forks on Github | 65| [link](https://github.com/econ-ark/HARK/network/members) | yes |
-| Significant | Online Activity | Issues submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
+| Significant | Online Activity | Issues submitted on Github | 130 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
 | Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |
-| Significant | Online Activity | PRs submitted on Github | 119 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
+| Significant | Online Activity | PRs submitted on Github | 161 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |
 | Significant | Online Activity | Average response time to Github PRs | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |
 | Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) | no |
 
@@ -151,9 +151,9 @@ Current total: TBD
 
 #### Github issues & PRs
 
-Current totals: 119 (issues) and 119 (PRs)
+Current totals: 130 (issues) and 161 (PRs) (checked 5/22/2019)
 
-Currently we're just getting all issues and PRs, but ideally we would distinguish between issues/PRs from core contributors and from the community.
+Currently we're just getting all issues and PRs in the HARK repository, but ideally we would distinguish between issues/PRs from core contributors and from the community.
 
 Also we don't currently have an easy way to track how long the issues are open, although it should be fairly easy to write a script to calculate this via the Github API, and probably someone has already written a script that does this.
 
