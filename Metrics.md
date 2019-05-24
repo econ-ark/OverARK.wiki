@@ -12,7 +12,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
 | Significant | Outputs |  Courses that teach HARK | 1 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |
 | Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | no |
-| Significant  | Outputs  | Number of DEMARKs | tbd  | link  |  no |
+| Significant  | Outputs  | Number of DEMARKs | 19  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes |
 | Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | no |
 | Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | no |
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
@@ -130,6 +130,12 @@ Conference talks about HARK should be listed on the econ-ark Google calendar.  P
 | Date  | Presenter | Venue | Talk Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | add content  |  add content  |  add content  |  add content  |  add content  | 
+
+#### Number of DEMARKs
+
+Current total: 19
+
+The number of DEMARKs is equivalent to the number of .ipynb files in [the DEMARK/notebooks folder](https://github.com/econ-ark/DemARK/tree/master/notebooks).
 
 #### Events
 
