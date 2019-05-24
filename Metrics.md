@@ -125,6 +125,7 @@ Current total: TBD
 | Course Name  | Institution | Instructor | Term | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Hands-On Heterogeneous Agent Macroeconomics |  Goethe University and SAFE (Sustainable Architecture for Finance in Europe)  |  Chris Carroll, Matt White  |  May 2018 (minicourse)  |  [syllabus](https://safe-frankfurt.de/fileadmin/user_upload/editor_common/Events/Chris_Carrol_Syllabus.pdf)  | 
+| Open Source Macro Bootcamp | The Becker Friedman Institute at the University of Chicago  |  Chris Carroll  |  July/August 2018 (two day training)  |  [program site](https://bfi.uchicago.edu/event/2018-open-source-macroeconomics-laboratory-osm-lab-boot-camp/)  | 
 
 Included in syllabus but not taught:
 * http://www.princeton.edu/~moll/ECO521_2016/521_SYLLABUS.pdf
