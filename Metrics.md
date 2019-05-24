@@ -67,6 +67,14 @@ Current total: 8
 
 The process for newly added REMARKs is outlined [here](https://github.com/econ-ark/OverARK/issues/15), the authoritative list of remarks is the directories in [this folder](https://github.com/econ-ark/REMARK/tree/master/REMARKs).
 
+Remarks of particular note:
+
+* a replication by Peter Ganong and Pascal J. Noel of their paper [“Consumer Spending During Unemployment: Positive and Normative Implications"](https://scholar.harvard.edu/files/ganong/files/ganong_noel_ui_2017.pdf), published in the National Bureau of Economic Research
+* a replication by Christopher Carroll of his paper [“Sticky Expectations and Consumption Dynamics”](https://www.econ2.jhu.edu/people/ccarroll/papers/cAndCwithStickyE/
+), forthcoming in the American Economic Journal: Macroeconomics
+* a replication by Christopher Carroll of his paper [“The Distribution of Wealth and the Marginal Propensity to Consume”](http://www.econ2.jhu.edu/people/ccarroll/papers/cstwMPC/), published in Quantitative Economics
+* a replication by Christopher Carroll of his paper [“Theoretical Foundations of Buﬀer Stock Saving”](http://www.econ2.jhu.edu/people/ccarroll/papers/BufferStockTheory/), forthcoming
+
 #### Number of major contributors
 
 Current total: 9
