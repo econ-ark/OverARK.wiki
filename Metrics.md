@@ -146,6 +146,8 @@ Current total: 19
 
 The number of DEMARKs is equivalent to the number of .ipynb files in [the DEMARK/notebooks folder](https://github.com/econ-ark/DemARK/tree/master/notebooks).
 
+Note: 12 of the DEMARKS were added between June 1 2018 and June 1 2019 according to Github.
+
 #### Events
 
 By events, we mean in-person meetings hosted by, run by, or dedicated in large part to discussing or working on HARK.  These can occur as part of a larger event, but are distinct from, say, giving a talk at a conference or meetup.
