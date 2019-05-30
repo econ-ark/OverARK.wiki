@@ -10,7 +10,7 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
 - [x] Collect release notes (see below), when finalized add to CHANGES.md.
 - [x] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
-- [x] Submit PR to HARK master branch containing release notes & other above changes.
+- [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
 - [x] Package with `python setup.py sdist`
 - [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 - [x] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark`
