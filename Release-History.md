@@ -12,7 +12,8 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 - [x] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
 - [x] Submit PR to HARK master branch containing release notes & changes to setup.py.
 - [x] Package with `python setup.py sdist`
-- [x] Push to test PyPI & [test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip): `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [x] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark`
 - [x] If above works, push to regular PyPI: `twine upload dist/*`
 - [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
 - [x] Create branch from tagged version, delete previous release branches if needed.
