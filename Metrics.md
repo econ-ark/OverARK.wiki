@@ -11,7 +11,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
 | Significant | Outputs |  Courses that teach HARK | 1 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |
-| Significant | Outputs |  Conference talks about HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | no |
+| Significant | Outputs |  Conference talks about HARK | 6 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |
 | Significant  | Outputs  | Number of DEMARKs | 19  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes |
 | Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | no |
 | Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | no |
@@ -138,7 +138,14 @@ Conference talks about HARK should be listed on the econ-ark Google calendar.  P
 
 | Date  | Presenter | Venue | Talk Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| add content  |  add content  |  add content  |  add content  |  add content  | 
+| September 13-14 , 2018  |  Chris Carroll |  Workshop on Housing, Credit and Heterogeneity: New Challenges for Stabilization Policies  |  Heterogeneity, Housing, and Macroeconomic Policy: An Agenda  |  [link](https://www.riksbank.se/en-gb/press-and-published/conferences/2018/housing-credit-and-heterogeneity-13-14-sept/) | 
+| Jun 19-21, 2018 | Chris Carroll |  Computation in Economics and Finance Conference  | The Econ-ARK project |  [link](https://editorialexpress.com/conference/CEF2018/program/CEF2018.html) | 
+| May 24-25, 2018  |  Chris Carroll, Matt White  |  Deutsche Bundesbank conference: International Conference on Household Finance. |  The Econ-ARK/HARK Toolkit for Heterogeneous Agent Modelling |  [link](https://www.bundesbank.de/resource/blob/760548/7d5427ff5154599f3b0450d12e2a38c7/mL/2018-05-24-eltville-programme-data.pdf) | 
+| May 22-23, 2018 |  Chris Carroll |  European Central Bank conference |  Workshop on Household Heterogeneity and Monetary Economics and Presentation of the HARK Toolbox.  | | 
+| December 13–15, 2017  |  Chris Carroll  |  Reserve Bank of Australia Quantitative Macroeconomics Workshop 2017 | The Distribution of Wealth and the Marginal Propensity to Consume | [link](https://www.rba.gov.au/publications/workshops/research/2017/) | 
+| Dec 11-12, 2017  |  Chris Carroll  |  Reserve Bank of New Zealand Conference on Heterogeneous Agents And Housing  |  The normal science of heterogeneous agents macroeconomics  |  [link](https://www.rbnz.govt.nz/research-and-publications/seminars-and-workshops/housing-household-debt-and-policy)  | 
+
+
 
 #### Number of DEMARKs
 
