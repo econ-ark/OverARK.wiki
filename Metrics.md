@@ -10,11 +10,11 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial | Online Activity | Major contributors| 9 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
 | Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
-| Significant | Outputs |  Courses that teach HARK | 1 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |
-| Significant | Outputs |  Conference talks about HARK | 6 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |
+| Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |
+| Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |
 | Significant  | Outputs  | Number of DEMARKs | 19  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes |
-| Significant | Events | Events at central banks & government institutions | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | no |
-| Significant | Events | Professional events | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | no |
+| Significant | Events | Events at central banks & government institutions | 3 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | yes |
+| Significant | Events | Professional events | 6 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | yes |
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |
 | Significant | Online Activity | Pip installations | 13456 | [link](https://pepy.tech/project/econ-ark) | yes |
 | Significant | Online Activity | Conda installations | 61 | [link](https://anaconda.org/conda-forge/econ-ark) | yes |
@@ -120,7 +120,7 @@ As part of the release process, the release manager (current @shaunagm) checks i
 
 #### Courses that teach HARK
 
-Current total: TBD
+Current total: 2
 
 | Course Name  | Institution | Instructor | Term | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -132,7 +132,7 @@ Included in syllabus but not taught:
 
 #### Conference talks about HARK
 
-Current total: 6
+Current total: 8
 
 Conference talks about HARK should be listed on the econ-ark Google calendar.  Periodically, a team member will review the calendar and add listings here.
 
@@ -161,7 +161,7 @@ By events, we mean in-person meetings hosted by, run by, or dedicated in large p
 
 ##### Events at central banks & government institutions 
 
-Current total: TBD
+Current total: 3
 
 | Date  | Presenter | Venue | Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -173,13 +173,13 @@ Norges Bank | | [link](https://web.archive.org/web/20180608165927/http://www.nat
 
 ##### Professional events
 
-Current total: TBD
+Current total: 6
 
 This is a catch-all category for outreach not captured by the category "courses", "conference talks", or "events at central banks & government institutions".  
 
 | Date  | Presenter | Venue | Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| | | | | |
+| May 6, 2019 | Shauna Gordon-McKeon, Chris Carroll, Matt White | PyCon | development sprint | |
 | Jun 19-21, 2018 | Chris Carroll, Matt White | Computation in Economics and Finance Conference | attended/co-organized "Developers Summit" | |
 | June 7, 2018 | Chris Carroll | Eurosystem Household Finance and Consumption Network, Bratislava | | |
 | Feb 16, 2018 | Chris Carroll | University of Delaware | seminar: Sticky Expectations and Consumption Dynamics | [link](https://web.archive.org/web/20180608170750/https://sites.udel.edu/econseminar/seminar-in-applied-economics/)|
