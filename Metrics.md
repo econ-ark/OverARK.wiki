@@ -140,12 +140,12 @@ Conference talks about HARK should be listed on the econ-ark Google calendar.  P
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | September 13-14 , 2018  |  Chris Carroll |  Workshop on Housing, Credit and Heterogeneity: New Challenges for Stabilization Policies  |  Heterogeneity, Housing, and Macroeconomic Policy: An Agenda  |  [link](https://www.riksbank.se/en-gb/press-and-published/conferences/2018/housing-credit-and-heterogeneity-13-14-sept/) | 
 | Jun 19-21, 2018 | Chris Carroll |  Computation in Economics and Finance Conference  | The Econ-ARK project |  [link](https://editorialexpress.com/conference/CEF2018/program/CEF2018.html) | 
+| June 8-9, 2018 | Chris Carroll | VESifo Venice Summer Institute | Sticky Expectations and Consumption Dynamics | [link](https://www.cesifo.org/en/node/741) | 
 | May 24-25, 2018  |  Chris Carroll, Matt White  |  Deutsche Bundesbank conference: International Conference on Household Finance. |  The Econ-ARK/HARK Toolkit for Heterogeneous Agent Modelling |  [link](https://www.bundesbank.de/resource/blob/760548/7d5427ff5154599f3b0450d12e2a38c7/mL/2018-05-24-eltville-programme-data.pdf) | 
 | May 22-23, 2018 |  Chris Carroll |  European Central Bank conference |  Workshop on Household Heterogeneity and Monetary Economics and Presentation of the HARK Toolbox.  | | 
 | December 13–15, 2017  |  Chris Carroll  |  Reserve Bank of Australia Quantitative Macroeconomics Workshop 2017 | The Distribution of Wealth and the Marginal Propensity to Consume | [link](https://www.rba.gov.au/publications/workshops/research/2017/) | 
-| Dec 11-12, 2017  |  Chris Carroll  |  Reserve Bank of New Zealand Conference on Heterogeneous Agents And Housing  |  The normal science of heterogeneous agents macroeconomics  |  [link](https://www.rbnz.govt.nz/research-and-publications/seminars-and-workshops/housing-household-debt-and-policy)  | 
-
-
+| Dec 11-12, 2017  |  Chris Carroll  |  Reserve Bank of New Zealand Conference on Heterogeneous Agents And Housing  |  The normal science of heterogeneous agents macroeconomics  |  [link](https://www.rbnz.govt.nz/research-and-publications/seminars-and-workshops/housing-household-debt-and-policy)  |
+| Sep 21-22, 2017 | Chris Carroll | Heterogeneous Agents and Agent-based Modeling: The Intersection of Policy and Research | Heterogeneous Macroeconomics and Reality | [link](http://people.brandeis.edu/~blebaron/agentConference/Program.html) | 
 
 #### Number of DEMARKs
 
@@ -163,9 +163,26 @@ By events, we mean in-person meetings hosted by, run by, or dedicated in large p
 
 Current total: TBD
 
+| Date  | Presenter | Venue | Title | Link to More Info |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| | | | | |
+| May 31 - Jun 6, 2018 | Chris Carroll | Bank of England | untitled seminar | [link](https://web.archive.org/web/20180608172057/https://www.bankofengland.co.uk/research/visitor-programme) |
+| Oct 5-6, 2017 | Chris Carroll | Danmarks Nationalbank, Deutsche Bundesbank and
+Norges Bank | | [link](https://web.archive.org/web/20180608165927/http://www.nationalbanken.dk/en/research/conferences_and_seminars/Pages/Conferences.aspx) |
+
 ##### Professional events
 
 Current total: TBD
+
+This is a catch-all category for outreach not captured by the category "courses", "conference talks", or "events at central banks & government institutions".  
+
+| Date  | Presenter | Venue | Title | Link to More Info |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| | | | | |
+| June 7, 2018 | Chris Carroll | Eurosystem Household Finance and Consumption Network, Bratislava | | |
+| Feb 16, 2018 | Chris Carroll | University of Delaware | seminar: Sticky Expectations and Consumption Dynamics | [link](https://web.archive.org/web/20180608170750/https://sites.udel.edu/econseminar/seminar-in-applied-economics/)|
+| Dec 18, 2017 | Chris Carroll | Australian National University | seminar: The Distribution of Wealth and the Marginal Propensity to Consume | [link](https://www.rse.anu.edu.au/seminars-events/calendar/previous-years-seminars/2017/) |
+| October 4, 2017 | Chris Carroll | University of Copenhagen | untitled seminar | |
 
 #### MyBinder Usage
 
