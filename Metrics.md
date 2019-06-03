@@ -132,7 +132,7 @@ Included in syllabus but not taught:
 
 #### Conference talks about HARK
 
-Current total: TBD
+Current total: 6
 
 Conference talks about HARK should be listed on the econ-ark Google calendar.  Periodically, a team member will review the calendar and add listings here.
 
