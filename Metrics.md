@@ -165,7 +165,8 @@ Current total: TBD
 
 | Date  | Presenter | Venue | Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| | | | | |
+| March 2019 | Chris Carroll | Norges Bank (the central bank of Norway) and Statistics Norway
+(the agency that compiles and controls the National Registry data) | informal presentation | |
 | May 31 - Jun 6, 2018 | Chris Carroll | Bank of England | untitled seminar | [link](https://web.archive.org/web/20180608172057/https://www.bankofengland.co.uk/research/visitor-programme) |
 | Oct 5-6, 2017 | Chris Carroll | Danmarks Nationalbank, Deutsche Bundesbank and
 Norges Bank | | [link](https://web.archive.org/web/20180608165927/http://www.nationalbanken.dk/en/research/conferences_and_seminars/Pages/Conferences.aspx) |
@@ -179,6 +180,7 @@ This is a catch-all category for outreach not captured by the category "courses"
 | Date  | Presenter | Venue | Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | | | | | |
+| Jun 19-21, 2018 | Chris Carroll, Matt White | Computation in Economics and Finance Conference | attended/co-organized "Developers Summit" | |
 | June 7, 2018 | Chris Carroll | Eurosystem Household Finance and Consumption Network, Bratislava | | |
 | Feb 16, 2018 | Chris Carroll | University of Delaware | seminar: Sticky Expectations and Consumption Dynamics | [link](https://web.archive.org/web/20180608170750/https://sites.udel.edu/econseminar/seminar-in-applied-economics/)|
 | Dec 18, 2017 | Chris Carroll | Australian National University | seminar: The Distribution of Wealth and the Marginal Propensity to Consume | [link](https://www.rse.anu.edu.au/seminars-events/calendar/previous-years-seminars/2017/) |
