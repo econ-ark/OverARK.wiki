@@ -9,7 +9,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial  | Outputs  | Number of REMARKs | 8  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 
 | Crucial | Online Activity | Major contributors| 9 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes |
-| Crucial | Misc | Features added to HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | no |
+| Crucial | Misc | Features added to HARK | 4 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes |
 | Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |
 | Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |
 | Significant  | Outputs  | Number of DEMARKs | 19  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes |
@@ -114,9 +114,28 @@ Grantors:
 
 #### Features added to HARK
 
-Current total: TBD
+Current total: 4
 
 As part of the release process, the release manager (current @shaunagm) checks in the release notes for additional economic modeling features and adds them here.  Submitters of pull requests will be asked to specify if their changes add any new features and/or families of features.  This metric therefore gets updated with each release.  To see features added over time, view the release notes for each version.
+
+_June 1 2019 to present_
+
+_From June 1 2018 to June 1 2019_
+
+* Adding a framework for solving multidimensional models with non-convex value
+functions and occasionally binding constraints, based on the “G2EGM” method by
+Druedahl & Jorgensen (2017).
+
+* Adding a framework for solving unidimensional models with a discrete-continuous choice
+structure, based on “The endogenous grid method for discrete-continuous dynamic
+choice models with (or without) taste shocks” by Iskhakov, Jorgensen, Rust, and
+Schjerning (Quantitative Economics 2017).
+
+* Improved and expanded warnings for solution non-existence (and other undesirable
+properties) in foundational consumption-savings model.
+
+* Generalized meta-parameters for aggregate productivity shocks models, enabling users
+to optimize the routines for their purposes.
 
 #### Courses that teach HARK
 
