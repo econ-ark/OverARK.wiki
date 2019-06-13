@@ -86,6 +86,7 @@ Point person:
 
 Participant:
 
+1. Get coverage of key HARK functions.*  [MNW; PKM, CDC and SGM will help as needed.]
 
 # 6 Month Roadmap
 
