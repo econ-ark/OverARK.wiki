@@ -1,6 +1,6 @@
 # Software Projects
 
-| Project Name  | Maintainers   | Short Description  |
+| Project Name/Address  | Maintainers   | Short Description  |
 | ------------- |:-------------:| -----:|
 | [Econ-ARK](https://econ-ark.org) | Chris Carroll, Matt White | toolkit for structural modeling of economic choices of heterogeneous agents |
 
