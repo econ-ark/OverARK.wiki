@@ -2,7 +2,7 @@
 
 | Project Name  | Maintainers   | Short Description  |
 | ------------- |:-------------:| -----:|
-| [Econ-Ark](https://econ-ark.org) | Chris Carroll, Matt White | toolkit for structural modeling of economic choices of heterogeneous agents |
+| [Econ-ARK](https://econ-ark.org) | Chris Carroll, Matt White | toolkit for structural modeling of economic choices of heterogeneous agents |
 
 
 # Groups
@@ -16,7 +16,7 @@
 
 | What        | When       | Where  |  Organized By |
 | ------------- |:-------------:| -----:|-----:|
-| CEF pre-conference dinner | June 27, 2019 | Ottawa, Canada | Chris Carroll & Econ-Ark team |
-| CEF pre-conference dinner | June 18, 2018 | Milan, Italy | Robert Kirby, Chris Carroll |
-
+| CEF pre-conference dinner | June 27, 2019 | Ottawa, Canada | Chris Carroll & Econ-ARK team |
+| CEF Developers' Summit | June 18, 2018 | Milan, Italy | Robert Kirby |
+| CFPB Econ-ARK Planning Conference | December 2015 | Chris Carroll, CFPB |
 
