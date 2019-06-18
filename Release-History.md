@@ -21,9 +21,12 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 
 _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HARK/blob/a85ff0ab3a8c122f930488c74b926d4807338868/Documentation/packaging.md))_
 
-- [ ] install [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) and [conda-build](https://conda.io/projects/conda-build/en/latest/install-conda-build.html), if you haven't already
-- [ ] log in to the econ-ark anaconda.org account ([details](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html#optional-uploading-packages-to-anaconda-org))
-- [ ] upload: `anaconda upload /home/jsmith/miniconda/conda-bld/linux-64/click-7.0-py37_0.tar.bz2` (but with path to correct package, obviously)
+(Warning: in following instructions online, I had trouble getting commands to be found, which leads me to believe there's some sort of environment I'm supposed to be activating.  For instance, the docs said to run `conda install anaconda-client` but this didn't work for me, I had to install via `pip install anaconda-client` to get it to recognize `anaconda` as a command.  Then `conda-build` wasn't recognized but `conda build` seemed to work instead.)
+
+- [ ] install [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) and [conda-build](https://conda.io/projects/conda-build/en/latest/install-conda-build.html) and the client, if you haven't already 
+- [ ] to build the package type `conda skeleton pypi econ-ark` and `conda-build econ-ark`
+- [ ] log in to the econ-ark anaconda.org account with `anaconda login` ([details](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html#optional-uploading-packages-to-anaconda-org))
+- [ ] upload: `anaconda upload /path-to-reository/HARK/conda-bld/linux-64/click-7.0-py37_0.tar.bz2` (check path + package name!)
 
 _Methods to test a release works:_
 
