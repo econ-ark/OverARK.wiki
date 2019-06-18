@@ -19,7 +19,14 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/0.9.0/).
 - [x] Create branch from tagged version, delete previous release branches if needed.
 - [x] Remove "ready for next release" labels.
 
-Methods to test a release works:
+_Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HARK/blob/a85ff0ab3a8c122f930488c74b926d4807338868/Documentation/packaging.md))_
+
+- [ ] install [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) and [conda-build](https://conda.io/projects/conda-build/en/latest/install-conda-build.html), if you haven't already
+- [ ] log in to the econ-ark anaconda.org account ([details](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html#optional-uploading-packages-to-anaconda-org))
+- [ ] upload: `anaconda upload /home/jsmith/miniconda/conda-bld/linux-64/click-7.0-py37_0.tar.bz2` (but with path to correct package, obviously)
+
+_Methods to test a release works:_
+
 - install new package and run unit tests
 - install new package and run: `>>> import HARK.simulation >>> HARK.simulation.drawBernoulli(5)`
 - change import in a remark and see if results change or errors are introduced
