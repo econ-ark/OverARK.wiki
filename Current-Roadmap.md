@@ -44,7 +44,7 @@ Point person:
 1. Raise awareness of toolkit through courses & presentations.* [CDC]
 1. Integrate Pablo’s student(s) with ongoing HARK development* [CDC]
 1. Recruit someone to replace Patrick* [CDC]
-1. Respond to Schmidt Futures* [CDC]
+1. Respond to SFF* [CDC]
 
 Participant:
 
