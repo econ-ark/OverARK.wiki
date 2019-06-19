@@ -32,7 +32,7 @@ End Date: August 31st 2019
 ### Misc
 1. integrate Pablo’s student(s) with ongoing HARK development* [CDC]
 1. recruit someone to replace Patrick* [CDC]
-1. respond to Schmidt Futures* [CDC]
+1. respond to SFF* [CDC]
 
 ## By Contributor
 
