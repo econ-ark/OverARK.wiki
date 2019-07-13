@@ -17,7 +17,7 @@ Upcoming sprints:
 * Make the __init__ methods in a family of classes more Pythonic by eliminating repetitive code that merely stores arguments as attributes: [HARK #228](https://github.com/econ-ark/HARK/issues/228)
 * Correctly represent a kinked function with a piecewise cubic interpolator.  [HARK #103](https://github.com/econ-ark/HARK/issues/103) Graduate-level economics background helpful but (probably) not required.
 * Make better / more flexible format for warnings. [HARK #130](https://github.com/econ-ark/HARK/issues/130). Experience with Python warnings and NumPy would be helpful.
-* Help research standards for levels of verbosity.  [HARK #283](https://github.com/econ-ark/HARK/issues/283). 
+* Help us implement logging.  [HARK #283](https://github.com/econ-ark/HARK/issues/283). 
 
 ### In Progress
 
