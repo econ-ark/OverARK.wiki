@@ -10,7 +10,7 @@ Upcoming sprints:
 * Help fix stylistic issues with Flake8: [HARK #262](https://github.com/econ-ark/HARK/issues/262). 
 * Help us expand our unit test coverage: [OverArk #18](https://github.com/econ-ark/OverARK/issues/18). (Involves pairing with team member.)
 
-### Some experience necessary
+### Some experience helpful
 * Debug configuration issues when using certain GPU/OS combinations. [Hark #347](https://github.com/econ-ark/HARK/issues/347)
 * Help us determine how to use HARK's graphical capabilities in a VM and/or help us save graphics without viewing them. [HARK #199](https://github.com/econ-ark/HARK/issues/199). Experience configuring configuring AWS or Google Cloud VMs needed.
 * Make the __init__ methods in a family of classes more Pythonic by eliminating repetitive code that merely stores arguments as attributes: [HARK #228](https://github.com/econ-ark/HARK/issues/228)
