@@ -1,10 +1,11 @@
-Upcoming sprints:
+[Join us via Slack!](https://join.slack.com/t/econark/shared_invite/enQtNjIyNjAyMDM0MDM4LTJlMGYxY2ViM2QwOGMwN2ZkZmUxZTk4M2EyNjU0MmIxNTNhNzFlNTdjODgwMWVhMTk3MzFmOGJlZDQ4OTFhYmY)
 
-*  Remote sprint: Saturday July 6th, 12pm-3pm EST. [Join us via Slack!](https://join.slack.com/t/econark/shared_invite/enQtNjIyNjAyMDM0MDM4LTJlMGYxY2ViM2QwOGMwN2ZkZmUxZTk4M2EyNjU0MmIxNTNhNzFlNTdjODgwMWVhMTk3MzFmOGJlZDQ4OTFhYmY)
+Upcoming sprints:
 * SciPy Sprints: Saturday July 13th.  [Learn more about the SciPy sprints.](https://www.scipy2019.scipy.org/sprints-schedule)
 
 ## Tasks
 
+* Debug configuration issues when using certain GPU/OS combinations. [Hark #347](https://github.com/econ-ark/HARK/issues/347)
 * Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).  No experience necessary.
 * Help fix stylistic issues with Flake8: [HARK #262](https://github.com/econ-ark/HARK/issues/262).  No experience necessary.
 * Help us expand our unit test coverage: [OverArk #18](https://github.com/econ-ark/OverARK/issues/18).  Involves pairing with remote team member, should have some experience writing unit tests
