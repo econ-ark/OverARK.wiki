@@ -5,10 +5,13 @@ Upcoming sprints:
 
 ## Tasks
 
+### No experience necessary
+* Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).
+* Help fix stylistic issues with Flake8: [HARK #262](https://github.com/econ-ark/HARK/issues/262). 
+* Help us expand our unit test coverage: [OverArk #18](https://github.com/econ-ark/OverARK/issues/18). (Involves pairing with team member.)
+
+### Some experience necessary
 * Debug configuration issues when using certain GPU/OS combinations. [Hark #347](https://github.com/econ-ark/HARK/issues/347)
-* Test out our installation instructions on your machine: [OverArk #28](https://github.com/econ-ark/OverARK/issues/28).  No experience necessary.
-* Help fix stylistic issues with Flake8: [HARK #262](https://github.com/econ-ark/HARK/issues/262).  No experience necessary.
-* Help us expand our unit test coverage: [OverArk #18](https://github.com/econ-ark/OverARK/issues/18).  Involves pairing with remote team member, should have some experience writing unit tests
 * Help us determine how to use HARK's graphical capabilities in a VM and/or help us save graphics without viewing them. [HARK #199](https://github.com/econ-ark/HARK/issues/199). Experience configuring configuring AWS or Google Cloud VMs needed.
 * Make the __init__ methods in a family of classes more Pythonic by eliminating repetitive code that merely stores arguments as attributes: [HARK #228](https://github.com/econ-ark/HARK/issues/228)
 * Correctly represent a kinked function with a piecewise cubic interpolator.  [HARK #103](https://github.com/econ-ark/HARK/issues/103) Graduate-level economics background helpful but (probably) not required.
