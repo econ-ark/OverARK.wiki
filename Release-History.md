@@ -8,16 +8,16 @@ See full release history [on PyPI](https://pypi.org/project/econ-ark/) and [on C
 ### Steps for creating a new release
 
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
-- [x] Collect release notes (see below), when finalized add to CHANGES.md.
-- [x] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
-- [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
-- [x] Package with `python setup.py sdist`
-- [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
-- [x] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
-- [x] If above works, push to regular PyPI: `twine upload dist/*`
-- [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
-- [x] Create branch from tagged version, delete previous release branches if needed.
-- [x] Remove "ready for next release" labels.
+- [ ] Collect release notes (see below), when finalized add to CHANGES.md.
+- [ ] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
+- [ ] Submit & merge PR to HARK master branch containing release notes & other above changes.
+- [ ] Package with `python setup.py sdist`
+- [ ] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [ ] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
+- [ ] If above works, push to regular PyPI: `twine upload dist/*`
+- [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
+- [ ] Create branch from tagged version, delete previous release branches if needed.
+- [ ] Remove "ready for next release" labels.
 
 _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HARK/blob/a85ff0ab3a8c122f930488c74b926d4807338868/Documentation/packaging.md))_
 
@@ -35,24 +35,32 @@ _Methods to test a release works:_
 - install new package and run: `>>> import HARK.simulation >>> HARK.simulation.drawBernoulli(5)`
 - change import in a remark and see if results change or errors are introduced
 
-### Release Notes for release in progress (0.10.0.dev3)
+### Release Notes for release in progress (0.10.1.dev1)
 
-### 0.10.0.dev3
+### 0.10.0.dev1
 
-Release Date: 05-17-2019
+Release Date: 07-18-2019
+
+#### Breaking Changes
+- See #302 under minor changes.
 
 #### Major Changes
-- Fixes multithreading problems by using Parallels(backend='multiprocessing'). ([287](https://github.com/econ-ark/HARK/pull/287))
-- Fixes bug caused by misapplication of check_conditions. ([284](https://github.com/econ-ark/HARK/pull/284))
-- Adds functions to calculate quadrature nodes and weights for numerically evaluating expectations in the presence of (log-)normally distributed random variables. ([258](https://github.com/econ-ark/HARK/pull/258))
+- ([]())
+- ([]())
+- ([]())
+- ([]())
 
 #### Minor Changes
-- Adds method decorator which validates that arguments passed in are not empty. ([282](https://github.com/econ-ark/HARK/pull/282)
-- Lints a variety of files.  These PRs include some additional/related minor changes, like replacing an `exec` function, removing some lambdas, adding some files to .gitignore, etc. ([274](https://github.com/econ-ark/HARK/pull/274), [276](https://github.com/econ-ark/HARK/pull/276), [277](https://github.com/econ-ark/HARK/pull/277), [278](https://github.com/econ-ark/HARK/pull/278), [281](https://github.com/econ-ark/HARK/pull/281))
-- Adds vim swp files to gitignore. ([269](https://github.com/econ-ark/HARK/pull/269))
-- Adds version dunder in init. ([265](https://github.com/econ-ark/HARK/pull/265))
-- Adds flake8 to requirements.txt and config. ([261](https://github.com/econ-ark/HARK/pull/261))
-- Adds some unit tests for IndShockConsumerType. ([256](https://github.com/econ-ark/HARK/pull/256))
+- ([]())
+- ([]())
+- ([]())
+- Restores functionality of SGU_solver. ([#341](https://github.com/econ-ark/HARK/pull/341))
+- Fixes datafile packaging issue. ([#322](https://github.com/econ-ark/HARK/pull/332))
+- Adds a call to updateIncomeProcess() in preSolve() to avoid solutions being based on wrong income process specifications if some parameters change between two solve() calls. ([#323](https://github.com/econ-ark/HARK/pull/323))
+- Makes checkConditions() less verbose when the checks are not actually performed by converting a print statement to an inline comment. ([#321](https://github.com/econ-ark/HARK/pull/321))
+- Raises more readable exception when simultate() is called without solving first. ([#315](https://github.com/econ-ark/HARK/pull/315)) 
+- Removes testing folder (part of ongoing test restructuring). ([#304](https://github.com/econ-ark/HARK/pull/304))
+- Fixes unintended behavior in default simDeath(). Previously, all agents would die off in the first period, but they were meant to always survive. ([#302](https://github.com/econ-ark/HARK/pull/302)) __Warning__: Potentially breaking change.
 
 #### Other Notes
 
