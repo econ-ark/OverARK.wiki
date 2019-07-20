@@ -1,4 +1,4 @@
-Econ-ARK provides development releases biweekly, if changes have been made in the preceding two weeks.  We aim to make [final (non-development)](https://www.python.org/dev/peps/pep-0440/#final-releases) releases every 3-6 months, depending on demand for new features and our availability to thoroughly test the new stable/default release for bugs and breaking changes.
+Econ-ARK aims to provide development releases biweekly, if changes have been made in the preceding two weeks.  We aim to make [final (non-development)](https://www.python.org/dev/peps/pep-0440/#final-releases) releases every 3-6 months, depending on demand for new features and our availability to thoroughly test the new stable/default release for bugs and breaking changes.
 
 Our releases are [hosted on PyPI](https://pypi.org/project/econ-ark/).
 
