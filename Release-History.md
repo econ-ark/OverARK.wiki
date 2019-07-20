@@ -39,7 +39,7 @@ _Methods to test a release works:_
 
 ### 0.10.0.dev1
 
-Release Date: 07-18-2019
+Release Date: 07-20-2019
 
 #### Breaking Changes
 - See #302 under minor changes.
@@ -63,6 +63,4 @@ Release Date: 07-18-2019
 - Raises more readable exception when simultate() is called without solving first. ([#315](https://github.com/econ-ark/HARK/pull/315)) 
 - Removes testing folder (part of ongoing test restructuring). ([#304](https://github.com/econ-ark/HARK/pull/304))
 - Fixes unintended behavior in default simDeath(). Previously, all agents would die off in the first period, but they were meant to always survive. ([#302](https://github.com/econ-ark/HARK/pull/302)) __Warning__: Potentially breaking change.
-
-#### Other Notes
 
