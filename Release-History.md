@@ -7,7 +7,7 @@ See full release history / version history [on PyPI](https://pypi.org/project/ec
 
 ### Steps for creating a new release
 
-- [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
+- [ ] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
 - [ ] Collect release notes (see below), when finalized add to CHANGES.md.
 - [ ] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
 - [ ] Submit & merge PR to HARK master branch containing release notes & other above changes.
@@ -24,7 +24,7 @@ _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HA
 (Warning: in following instructions online, I had trouble getting commands to be found, which leads me to believe there's some sort of environment I'm supposed to be activating.  For instance, the docs said to run `conda install anaconda-client` but this didn't work for me, I had to install via `pip install anaconda-client` to get it to recognize `anaconda` as a command.  Then `conda-build` wasn't recognized but `conda build` seemed to work instead.)
 
 - [ ] install [conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) and [conda-build](https://conda.io/projects/conda-build/en/latest/install-conda-build.html) and the client, if you haven't already 
-- [ ] to build the package `conda skeleton pypi econ-ark` then `conda build econ-ark` (note: build is not created within the HARK repository but in a folder where anaconda is installed, the output of `conda build econ-ark` should show you where)
+- [ ] to build the package `conda skeleton pypi econ-ark` then `conda build econ-ark` (note: build is not created within the HARK repository but in a folder where anaconda is installed, the output of `conda build econ-ark` should show you where).  to do this with a dev version, use the syntax `conda skeleton pypi econ-ark --version=0.10.1.dev1` (`conda build econ-ark` should stay the same)
 - [ ] test this local version with `conda install --use-local econ-ark` (you may have issues with this if your current version of econ-ark was installed into conda via pip rather than `conda install`, which it probably was given our readme instructions)
 - [ ] log in to the econ-ark anaconda.org account with `anaconda login` ([details](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html#optional-uploading-packages-to-anaconda-org))
 - [ ] upload: `anaconda upload /path-to-reository/HARK/conda-bld/linux-64/click-7.0-py37_0.tar.bz2` (check path + package name!)
