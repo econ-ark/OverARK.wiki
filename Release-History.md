@@ -43,4 +43,4 @@ _Methods to test a release works:_
 Release Date: 07-22-2019
 
 #### Minor Changes
-- Revert pre-solve commit due to bug.  ([#363](https://github.com/econ-ark/HARK/pull/363))
+- Revert presolve update due to bug.  ([#363](https://github.com/econ-ark/HARK/pull/363))
