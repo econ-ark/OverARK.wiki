@@ -28,6 +28,7 @@ _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HA
 - [ ] test this local version with `conda install --use-local econ-ark` (you may have issues with this if your current version of econ-ark was installed into conda via pip rather than `conda install`, which it probably was given our readme instructions)
 - [ ] log in to the econ-ark anaconda.org account with `anaconda login` ([details](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html#optional-uploading-packages-to-anaconda-org))
 - [ ] upload: `anaconda upload /path-to-reository/HARK/conda-bld/linux-64/econ-ark-version-number.0-py37_0.tar.bz2` (check path + package name, you __will__ need to customize them!)
+- [ ] make builds for other platforms: `conda convert --platform all $pathtopackage -o outputdir/` and then upload them all (afaik you need to do them individually withn `anaconda upload`)
 
 _Methods to test a release works:_
 
