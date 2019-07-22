@@ -1,7 +1,7 @@
 ### Release History
 
 * Latest stable release: [0.10.1](https://pypi.org/project/econ-ark/0.10.1/) - May 30th, 2019
-* Latest development release: [0.10.0.dev3](https://pypi.org/project/econ-ark/0.10.0.dev3/) - May 18th, 2019 (same content as 0.10.1)
+* Latest development release: [0.10.1.dev2]() - July 22nd, 2019
 
 See full release history / version history [on PyPI](https://pypi.org/project/econ-ark/) and [on Conda](https://anaconda.org/econ-ark/econ-ark).  You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/master/CHANGES.md) for details.
 
@@ -38,30 +38,9 @@ _Methods to test a release works:_
 
 ### Release Notes for release in progress (0.10.1.dev1)
 
-### 0.10.0.dev1
+### 0.10.1.dev2
 
-Release Date: 07-20-2019
-
-#### Breaking Changes
-- See #302 under minor changes.
-
-#### Major Changes
-- Adds BayerLuetticke notebooks and functionality. ([#328](https://github.com/econ-ark/HARK/pull/328))
+Release Date: 07-22-2019
 
 #### Minor Changes
-- Fixes one-asset HANK models for endowment economy (had MP wired in as the shock). ([#355](https://github.com/econ-ark/HARK/pull/355))
-- Removes jupytext *.py files. ([#354](https://github.com/econ-ark/HARK/pull/354))
-- Reorganizes documentation and configures it to work with Read the Docs. ([#353](https://github.com/econ-ark/HARK/pull/353))
-- Adds notebook illustrating dimensionality reduction in Bayer and Luetticke. ([#345](https://github.com/econ-ark/HARK/pull/345))
-- Adds notebook illustrating how the Bayer & Luetticke invoke the discrete cosine transformation(DCT) and fixed copula to reduce dimensions of the problem.([#344](https://github.com/econ-ark/HARK/pull/344))
-- Makes BayerLuetticke HANK tools importable as a module. ([#342](https://github.com/econ-ark/HARK/pull/342))
-- Restores functionality of SGU_solver. ([#341](https://github.com/econ-ark/HARK/pull/341))
-- Fixes datafile packaging issue. ([#332](https://github.com/econ-ark/HARK/pull/332))
-- Deletes .py file from Bayer-Luetticke folder. ([#329](https://github.com/econ-ark/HARK/pull/329))
-- Add an empty method for preSolve called checkRestrictions that can be overwritten in classes inheriting from AgentType to check for illegal parameter values. ([#324](https://github.com/econ-ark/HARK/pull/324))
-- Adds a call to updateIncomeProcess() in preSolve() to avoid solutions being based on wrong income process specifications if some parameters change between two solve() calls. ([#323](https://github.com/econ-ark/HARK/pull/323))
-- Makes checkConditions() less verbose when the checks are not actually performed by converting a print statement to an inline comment. ([#321](https://github.com/econ-ark/HARK/pull/321))
-- Raises more readable exception when simultate() is called without solving first. ([#315](https://github.com/econ-ark/HARK/pull/315)) 
-- Removes testing folder (part of ongoing test restructuring). ([#304](https://github.com/econ-ark/HARK/pull/304))
-- Fixes unintended behavior in default simDeath(). Previously, all agents would die off in the first period, but they were meant to always survive. ([#302](https://github.com/econ-ark/HARK/pull/302)) __Warning__: Potentially breaking change.
-
+- Revert pre-solve commit due to bug.  ([#363](https://github.com/econ-ark/HARK/pull/363))
