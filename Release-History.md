@@ -27,7 +27,7 @@ _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HA
 - [ ] to build the package `conda skeleton pypi econ-ark` then `conda build econ-ark` (note: build is not created within the HARK repository but in a folder where anaconda is installed, the output of `conda build econ-ark` should show you where).  to do this with a dev version, use the syntax `conda skeleton pypi econ-ark --version=0.10.1.dev1` (`conda build econ-ark` should stay the same)
 - [ ] test this local version with `conda install --use-local econ-ark` (you may have issues with this if your current version of econ-ark was installed into conda via pip rather than `conda install`, which it probably was given our readme instructions)
 - [ ] log in to the econ-ark anaconda.org account with `anaconda login` ([details](https://conda.io/projects/conda-build/en/latest/user-guide/tutorials/build-pkgs-skeleton.html#optional-uploading-packages-to-anaconda-org))
-- [ ] upload: `anaconda upload /path-to-reository/HARK/conda-bld/linux-64/click-7.0-py37_0.tar.bz2` (check path + package name!)
+- [ ] upload: `anaconda upload /path-to-reository/HARK/conda-bld/linux-64/econ-ark-version-number.0-py37_0.tar.bz2` (check path + package name, you __will__ need to customize them!)
 
 _Methods to test a release works:_
 
