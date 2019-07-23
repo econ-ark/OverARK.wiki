@@ -36,11 +36,11 @@ _Methods to test a release works:_
 - install new package and run: `>>> import HARK.simulation >>> HARK.simulation.drawBernoulli(5)`
 - change import in a remark and see if results change or errors are introduced
 
-### Release Notes for release in progress (0.10.1.dev1)
+### Release Notes for release in progress
 
-### 0.10.1.dev2
+### 0.10.1.dev3
 
 Release Date: 07-22-2019
 
 #### Minor Changes
-- Revert presolve update due to bug.  ([#363](https://github.com/econ-ark/HARK/pull/363))
+- Missed pre-solve fix (see [#363](https://github.com/econ-ark/HARK/pull/363) also) for context). ([#367](https://github.com/econ-ark/HARK/pull/367))
