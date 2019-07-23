@@ -1,7 +1,7 @@
 ### Release History
 
 * Latest stable release: [0.10.1](https://pypi.org/project/econ-ark/0.10.1/) - May 30th, 2019
-* Latest development release: [0.10.3.dev2](https://pypi.org/project/econ-ark/0.10.1.dev3/) - July 23rd, 2019
+* Latest development release: [0.10.3.dev3](https://pypi.org/project/econ-ark/0.10.1.dev3/) - July 23rd, 2019
 
 See full release history / version history [on PyPI](https://pypi.org/project/econ-ark/) and [on Conda](https://anaconda.org/econ-ark/econ-ark).  You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/master/CHANGES.md) for details.
 
