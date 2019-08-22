@@ -109,8 +109,19 @@ End Date: December 31st 2019
 * Refactor deep model structure
 * Document new deep model structure
 
-### Begin planning HARK 2.0
-* Generate a design document for HARK 2.0.  What is the overarching structure, and what other frameworks would fit within it?  
+### Begin planning HARK 1.0
+* Generate a design document for HARK 1.0.  What is the overarching structure, and what other frameworks would fit within it?  
    * Foundation for modeling improvements is Pablo's work on dolo/dolARK
    * Map out future "frameworks" besides HARK
       * Incorporate Jackie’s work with Mesa and agent-based modeling, and/or 
+
+# More Distant Goals
+
+The [REMARK](https://github.com/econ-ark/REMARK) repo is a start at defining a standard for reproducible results in computational economics, but only a start.  Eventually, we would like to have a system set up so that
+1. People can submit a request for a project to be turned into a reproducible archive, and there will be an automated system that checks their submission to make sure that it satisfies a set of baseline criteria
+   * The first version of these criteria will be identical to the criteria for the projected journal we are thinking of creating
+   * Since that journal will start off as a clone of the [Journal of Open Source Software](https://joss.theoj.org/), we will adopt all of the requirements that are already in place for JOSS submissions
+   * In addition to those requirements, we will need a system for creating a standalone archive that in principle anybody with a functioning computer could use to reproduce the results
+1. The right technology for doing this is probably a Docker container
+1. There are lots of thorny issues we will have to tackle if we want to make a system that can handle proprietary code and data.
+   * We will put off those issues for now; the first version of the system should be designed to handle only open source projects using tools and languages with modern version control technologies (like python and julia)
