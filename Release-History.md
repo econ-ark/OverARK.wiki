@@ -38,9 +38,11 @@ _Methods to test a release works:_
 
 ### Release Notes for release in progress
 
-### 0.10.1.dev3
+### 0.10.1.dev4
 
-Release Date: 07-23-2019
+Release Date: 09-19-2019
 
 #### Minor Changes
-- Missed pre-solve fix (see [#363](https://github.com/econ-ark/HARK/pull/363) also) for context). ([#367](https://github.com/econ-ark/HARK/pull/367))
+- NEED NOTE: https://github.com/econ-ark/HARK/pull/386 ([#386](https://github.com/econ-ark/HARK/pull/386))
+- Documents the procedure for constructing value function inverses and fixes bug in which survival rate was not included in absolute patience factor. ([#383](https://github.com/econ-ark/HARK/pull/383))
+- Fix problems that sometimes prevented multiprocessing from working. ([#377](https://github.com/econ-ark/HARK/pull/377))
