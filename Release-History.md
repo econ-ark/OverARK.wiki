@@ -1,7 +1,7 @@
 ### Release History
 
 * Latest stable release: [0.10.1](https://pypi.org/project/econ-ark/0.10.1/) - May 30th, 2019
-* Latest development release: [0.10.3.dev3](https://pypi.org/project/econ-ark/0.10.1.dev3/) - July 23rd, 2019
+* Latest development release: [0.10.1.dev4](https://pypi.org/project/econ-ark/0.10.1.dev4/) - September 19th, 2019
 
 See full release history / version history [on PyPI](https://pypi.org/project/econ-ark/) and [on Conda](https://anaconda.org/econ-ark/econ-ark).  You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/master/CHANGES.md) for details.
 
@@ -9,7 +9,7 @@ See full release history / version history [on PyPI](https://pypi.org/project/ec
 
 - [ ] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
 - [ ] Collect release notes (see below), when finalized add to CHANGES.md.
-- [ ] Bump version number in readme, setup.py and in `__init__.py` (`__version__`).
+- [ ] Bump version number in setup.py and in `__init__.py` (`__version__`).
 - [ ] Submit & merge PR to HARK master branch containing release notes & other above changes.
 - [ ] Package with `python setup.py sdist`
 - [ ] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
