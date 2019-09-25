@@ -105,6 +105,9 @@ End Date: August 31st 2019
 
 End Date: December 31st 2019
 
+### Misc
+* End Python 2 support
+
 ### Refactor HARK
 * Refactor deep model structure
 * Document new deep model structure
