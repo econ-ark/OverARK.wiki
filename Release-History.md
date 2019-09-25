@@ -38,11 +38,9 @@ _Methods to test a release works:_
 
 ### Release Notes for release in progress
 
-### 0.10.1.dev4
+### 0.10.1.dev5
 
-Release Date: 09-19-2019
+Release Date: 09-25-2019
 
 #### Minor Changes
-- Fixes cubic interpolation in KinkedRSolver. ([#386](https://github.com/econ-ark/HARK/pull/386))
-- Documentes the procedure for constructing value function inverses and fixes bug in which survival rate was not included in absolute patience factor. ([#383](https://github.com/econ-ark/HARK/pull/383))
-- Fixes problems that sometimes prevented multiprocessing from working. ([#377](https://github.com/econ-ark/HARK/pull/377))
+- Added portfolio choice between risky and safe assets (ConsPortfolioModel). ([#241](https://github.com/econ-ark/HARK/pull/241))
