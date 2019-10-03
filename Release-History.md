@@ -38,9 +38,10 @@ _Methods to test a release works:_
 
 ### Release Notes for release in progress
 
-### 0.10.1.dev5
+### 0.10.2
 
-Release Date: 09-25-2019
+Release Date: 10-03-2019
 
 #### Minor Changes
-- Added portfolio choice between risky and safe assets (ConsPortfolioModel). ([#241](https://github.com/econ-ark/HARK/pull/241))
+- Add some bugfixes and unit tests to HARK.core. ([#401](https://github.com/econ-ark/HARK/pull/401))
+- Fix error in discrete portfolio choice's AdjustPrb. ([#391](https://github.com/econ-ark/HARK/pull/391))
