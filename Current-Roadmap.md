@@ -1,109 +1,60 @@
-_Note: bolded individuals are “point people” for a given task, starred items are higher priority than non-starred items._
-
 See [past roadmaps](https://github.com/econ-ark/OverARK/wiki/Past-Roadmaps) for details on past roadmaps.
 
 # 3 Month Roadmap
-End Date: August 31st 2019
 
-## By Goal
+End Date: January 15th 2020
 
-### Improve testing
-1. Research best practices for unit testing compute-heavy software. [SGM]
-1. Get coverage of key HARK functions.*  [MNW; PKM, CDC and SGM will help as needed.]
+## Ordered By Goal
 
-### Improve documentation
-1. Move documentation to ReadTheDocs, set up auto-updating, etc.* [SGM will manage contract with RTD]
-1. Re-organize project information.* [SGM]
-1. Create “how to use HARK” walkthrough using Jupyter notebook, based on content from the HARK Manual.  [MNW]
+### Integrating Econ-Ark and Dolo
+* arrange further meeting w/ Sebastian, Pablo, Chris to explain Dolo [SB]
+* implement three models (Krusell-Smith, Ayiagari, CSTWMPC) using hybrid of Hark and Dolark, including formal mathematical description of the models being solved [SB]
 
-### Create and improve access to instructional content
-1. Create comprehensive index of content in all of the repos and notebooks, probably on econark.org.* [SGM will manage contract with A-S]
-1. Add 2 to 3 new “real” notebooks corresponding to papers which use HARK.*  [CDC]
-1. Speed up loading of REMARKs using JupyterHub or alternative.* [SGM]
+### Improve Testing
+* get notebooks integrated into testing [MS]
+* full coverage of core modules [MS; blocked by CDC who needs to confirm which modules to cover]
 
-### Grow community
-1. Create a community growth plan and priorities list.* [SGM]
-1. Hire a community manager to implement growth plan. [SGM]
-1. Raise awareness of toolkit through courses & presentations.* [CDC]
-
-### Improve HARK functionality 
-1. Add features to HARK re: risky investments and housing choice.* [PKM; CDC and MNW supporting]
+### Improve Documentation/Information
+* re-organize project repositories [SGM via Sam Brice]
+* update workflow for notebooks that are documentation vs not documentation [SGM]
+* create comprehensive index of content in all of the repos and notebooks [SGM via Andrij Stachurski]
+* synthesize existing “how to use HARK” materials (or create new ones as needed) into walkthrough(s) using Jupyter notebook, based on content from the HARK Manual [SB]
+* speed up loading of REMARKs [MS]
 
 ### Misc
-1. integrate Pablo’s student(s) with ongoing HARK development* [CDC]
-1. recruit someone to replace Patrick* [CDC]
-1. respond to SFF* [CDC]
+* stop supporting Python 2 [MS]
+* determine a plan for linking HARK versions to notebooks [SGM; MS can help]
+* keep an eye out for low-effort ways to continue supporting/building community [everyone]
+* PKM needs to finish work re: risky investments and housing choice [SGM]
+* respond to SFF, possibly with arkhiver project [CDC]
 
-## By Contributor
+## Ordered By Contributor
 
 ### CDC
-
-Point person:
-
-1. Add 2 to 3 new “real” notebooks corresponding to papers which use HARK.*  [CDC]
-1. Raise awareness of toolkit through courses & presentations.* [CDC]
-1. Integrate Pablo’s student(s) with ongoing HARK development* [CDC]
-1. Recruit someone to replace Patrick* [CDC]
-1. Respond to SFF* [CDC]
-
-Participant:
-
-1. Add features to HARK re: risky investments and housing choice.* [PKM; CDC and MNW supporting]
-1. Get coverage of key HARK functions.*  [MNW; PKM, CDC and SGM will help as needed.]
-
-### MNW
-
-Point person:
-
-1. Get coverage of key HARK functions.*  [MNW; PKM, CDC and SGM will help as needed.]
-1. Create “how to use HARK” walkthrough using Jupyter notebook, based on content from the HARK Manual.  [MNW]
-
-Participant:
-
-1. Add features to HARK re: risky investments and housing choice.* [PKM; CDC and MNW supporting]
+* respond to SFF, possibly with arkhiver project [CDC]
+* full coverage of core modules [MS; blocked by CDC who needs to confirm which modules to cover]
 
 ### SGM
+* determine a plan for linking HARK versions to notebooks [SGM; MS can help]
+* PKM needs to finish work re: risky investments and housing choice [SGM]
+* re-organize project repositories [SGM via Sam Brice]
+* update workflow for notebooks that are documentation vs not documentation [SGM]
+* create comprehensive index of content in all of the repos and notebooks [SGM via Andrij Stachurski]
 
-Point person:
+### SB
+* arrange further meeting w/ Sebastian, Pablo, Chris to explain Dolo [SB]
+* implement three models (Krusell-Smith, Ayiagari, CSTWMPC) using hybrid of Hark and Dolark, including formal mathematical description of the models being solved [SB]
+* synthesize existing “how to use HARK” materials (or create new ones as needed) into walkthrough(s) using Jupyter notebook, based on content from the HARK Manual [SB]
 
-1. Research best practices for unit testing compute-heavy software. [SGM]
-1. Move documentation to ReadTheDocs, set up auto-updating, etc.* [SGM will manage contract with RTD]
-1. Re-organize project information.* [SGM]
-1. Create comprehensive index of content in all of the repos and notebooks, probably on econark.org.* [SGM will manage contract with A-S]
-1. Speed up loading of REMARKs using JupyterHub or alternative.* [SGM]
-1. Create a community growth plan and priorities list.* [SGM]
-1. Hire a community manager to implement growth plan. [SGM]
-
-Participant:
-
-1. Get coverage of key HARK functions.*  [MNW; PKM, CDC and SGM will help as needed.]
-
-### PKM
-
-Point person:
-
-1. Add features to HARK re: risky investments and housing choice.* [PKM; CDC and MNW supporting]
-
-Participant:
-
-1. Get coverage of key HARK functions.*  [MNW; PKM, CDC and SGM will help as needed.]
-
-# 6 Month Roadmap
-
-End Date: August 31st 2019
-
-### Improve testing
-1. Full (>90%) unit test coverage for HARK.
-
-### Improve documentation/instructional content
-* Develop introductory sequences targeted to newcomers with specific skillsets (PhD students, faculty, etc)
-
-### Improve HARK functionality (Think Forward grant)
-* Integrate risky investment and housing choice features with each other
+### MS
+* get notebooks integrated into testing [MS]
+* full coverage of core modules [MS; blocked by CDC who needs to confirm which modules to cover]
+* speed up loading of REMARKs [MS]
+* stop supporting Python 2 [MS]
 
 # 12 Month Roadmap
 
-End Date: December 31st 2019
+End Date: January 15th 2020
 
 ### Misc
 * End Python 2 support
