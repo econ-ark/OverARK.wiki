@@ -6,6 +6,8 @@ This wiki is meant to be the "authoritative" source of truth for public informat
 
 [[Current Roadmap]]
 
+(Related: see Chris and Shauna [on the Open Source Directions podcast](https://www.youtube.com/watch?v=K_x_Eb9tDfc), where we talk quite a bit about our roadmap.)
+
 ### Other econ-ARK places
 
 Project boards: [Issues & PRs](https://github.com/orgs/econ-ark/projects/1), [To Dos](https://github.com/orgs/econ-ark/projects/2)
