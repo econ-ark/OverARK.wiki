@@ -38,10 +38,20 @@ _Methods to test a release works:_
 
 ### Release Notes for release in progress
 
-### 0.10.2
+### 0.10.3
 
-Release Date: 10-03-2019
+Release Date: ? 10-03-2019
+
+#### Major Changes
+
+- Added constrained perfect foresight model solution. ([#299](https://github.com/econ-ark/HARK/pull/299)
+- ([]())
 
 #### Minor Changes
-- Add some bugfixes and unit tests to HARK.core. ([#401](https://github.com/econ-ark/HARK/pull/401))
-- Fix error in discrete portfolio choice's AdjustPrb. ([#391](https://github.com/econ-ark/HARK/pull/391))
+
+- Fixed matplotlib GUI error. ([#444](https://github.com/econ-ark/HARK/pull/444))
+- Pinned sphinx dependency. ([#436](https://github.com/econ-ark/HARK/pull/436))
+- Fixed sphinx dependency errors. ([#411](https://github.com/econ-ark/HARK/pull/411))
+- Refactored simultation.py. ([#408](https://github.com/econ-ark/HARK/pull/408))
+- ([]())
+- ([]())
