@@ -7,12 +7,12 @@ See full release history / version history [on PyPI](https://pypi.org/project/ec
 
 ### Steps for creating a new release
 
-- [ ] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
-- [ ] Collect release notes (see below), when finalized add to CHANGES.md.
-- [ ] Bump version number in setup.py and in `__init__.py` (`__version__`).
-- [ ] Submit & merge PR to HARK master branch containing release notes & other above changes.
-- [ ] Package with `python setup.py sdist`
-- [ ] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
+- [x] Collect release notes (see below), when finalized add to CHANGES.md.
+- [x] Bump version number in setup.py and in `__init__.py` (`__version__`).
+- [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
+- [x] Package with `python setup.py sdist`
+- [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 - [ ] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
 - [ ] If above works, push to regular PyPI: `twine upload dist/*`
 - [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
