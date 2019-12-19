@@ -14,11 +14,11 @@ See full release history / version history [on PyPI](https://pypi.org/project/ec
 - [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
 - [x] Package with `python setup.py sdist`
 - [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
-- [ ] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
-- [ ] If above works, push to regular PyPI: `twine upload dist/*`
-- [ ] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
-- [ ] Create branch from tagged version, delete previous release branches if needed.
-- [ ] Remove "ready for next release" labels.
+- [x] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
+- [x] If above works, push to regular PyPI: `twine upload dist/*`
+- [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
+- [x] Create branch from tagged version, delete previous release branches if needed.
+- [x] Remove "ready for next release" labels.
 
 _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HARK/blob/a85ff0ab3a8c122f930488c74b926d4807338868/Documentation/packaging.md))_
 
