@@ -39,6 +39,8 @@ _Methods to test a release works:_
 
 ### Release Notes for release in progress
 
+NOTE: For next release, put a note, "This is the first release where Python 2 is no longer supported."
+
 ### 0.10.3
 
 Release Date: 12-12-2019
