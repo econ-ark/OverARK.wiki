@@ -33,6 +33,4 @@ Currently all the model code in the HARK toolkit is written to run on CPUs and i
 ### Possible mentors
 * Christopher Carroll
 * Mridul Seth
-* 
-
 
