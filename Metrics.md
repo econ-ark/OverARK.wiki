@@ -9,7 +9,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial  | Outputs  | Number of REMARKs | 12  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020/03/06 |
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020/03/06 |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020/03/06 |
-| Crucial | Misc | Features added to HARK | 4 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes |  |
+| Crucial | Misc | Features added to HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-03-06 |
 | Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |  |
 | Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |  |
 | Significant  | Outputs  | Number of DEMARKs | 19  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes |  |
@@ -117,11 +117,25 @@ Grantors:
 
 #### Features added to HARK
 
-Current total: 4
+Current total: 8 
 
 As part of the release process, the release manager (current @shaunagm) checks in the release notes for additional economic modeling features and adds them here.  Submitters of pull requests will be asked to specify if their changes add any new features and/or families of features.  This metric therefore gets updated with each release.  To see features added over time, view the release notes for each version.
 
-_June 1 2019 to present_
+_June 1 2019 to present_ (2020-03-06)
+
+**2020-03-05 - 0.10.4**
+
+* Move non-reusable model code to examples directory, BayerLuetticke, FashionVictim now in examples instead of in HARK code #442
+* Load default parameters for ConsumptionSaving models #466
+* Improved implementation of parallelNelderMead #300
+
+**2019-12-12 - 0.10.3**
+
+Added constrained perfect foresight model solution. 
+
+**2019-10-03 - 0.10.2**
+
+No major changes.
 
 _From June 1 2018 to June 1 2019_
 
