@@ -6,7 +6,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | Crucial  | Outputs  | Papers that use HARK | 4  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |  |
 | Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |  |
-| Crucial  | Outputs  | Number of REMARKs | 8  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes |   |
+| Crucial  | Outputs  | Number of REMARKs | 12  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020/03/06 |
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020/03/06 |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020/03/06 |
 | Crucial | Misc | Features added to HARK | 4 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes |  |
@@ -63,7 +63,7 @@ Papers found but not included in lists above:
 
 #### Number of REMARKs
 
-Current total: 8
+Current total: 12 (2020/03/06)
 
 The process for newly added REMARKs is outlined [here](https://github.com/econ-ark/OverARK/issues/15), the authoritative list of remarks is the directories in [this folder](https://github.com/econ-ark/REMARK/tree/master/REMARKs).
 
