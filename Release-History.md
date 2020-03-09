@@ -19,6 +19,7 @@ See full release history / version history [on PyPI](https://pypi.org/project/ec
 - [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
 - [x] Create branch from tagged version, delete previous release branches if needed.
 - [x] Remove "ready for next release" labels.
+- [ ] Update this wiki page to point to new releases.
 
 _Follow up: releasing on Conda (from [this guide](https://github.com/econ-ark/HARK/blob/a85ff0ab3a8c122f930488c74b926d4807338868/Documentation/packaging.md))_
 
