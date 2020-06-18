@@ -4,7 +4,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 | Priority | Category | Metric Name | Value | More Info | In Use | Last Updated | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
-| Crucial  | Outputs  | Papers that use HARK | 5  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020/03/06 |
+| Crucial  | Outputs  | Papers that use HARK | 5  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020/06/18 |
 | Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |  |
 | Crucial  | Outputs  | Number of REMARKs | 12  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020/03/06 |
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020/03/06 |
@@ -30,7 +30,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 #### Papers that use/cite HARK
 
-Current total: 7 use, 2 cite (last checked 3/28/2019)
+Current total: 7 use, 2 cite (last checked 6/18/2020)
 
 We find papers that cite HARK using a combination of Google Scholar, by searching for "econ-ark" and for the various DOIs for HARK [listed on Zenodo](https://zenodo.org/record/1332015).  It's important to note that Google Scholar is only able to search abstracts and only for the past year, so we may end up wanting to supplement with Web of Science.
 
