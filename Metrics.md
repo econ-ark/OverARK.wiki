@@ -57,12 +57,10 @@ List of papers that cite but do not use HARK:
 
 Papers found but not included in lists above:
 
-* ["Sticky Expectations and Consumption Dynamics" by Carroll et al (2019)](http://www.econ2.jhu.edu/people/ccarroll/papers/cAndCwithStickyE/) - not published, possibly just an update of the nber.org paper?
 * ["Solving discrete time heterogeneous agent models with aggregate risk and many idiosyncratic states by perturbation" by Bayer & Luetticke (2018)](https://www.wiwi.uni-konstanz.de/typo3temp/secure_downloads/68577/0/8e5d8538487e9998503997c78d81b6e18feff2a7/Bayer_Solving_discrete_time_heterogeneous_agent_models_with_aggregate_risk_and_many_idiosyncratic_states_by_perturbation.pdf) - again, not published, not sure priority compared to previous version
 * ["The effect of debt on default and consumption: Evidence from housing policy in the great recession"  by Ganong & Noel (2019) - unpublished working paper](https://scholar.harvard.edu/files/ganong/files/ganong_noel_housing.pdf) - previous version of the NBER working paper 
 * ["When Inequality Matters for Macro and Macro Matters for Inequality" by Ahn et al (2017) - presentation at 'Macro, Money and International Finance'](https://www.cesifo-group.de/dms/ifodoc/docs/Akad_Conf/CFP_CONF/CFP_CONF_2017/mmi17-Brunnermeier/Paper/mmi17_Wolf0/mmi17_Wolf.pdf) - duplicate and less authoritative version of the NBER Annual Review paper
-* "Fiftieth Anniversary Handbook of the American Farm Economic Association" - published in 1961, so unless HARK has a time travel module...
-* ["Scarred Consumption"](https://static1.squarespace.com/static/5bbd7f9165019f8db3ff3f07/t/5c3e3fa30ebbe8bff0f819f1/1547583402626/Draft_MalmendierShen_04jan2019.pdf) - was returned on the search but I don't see where it cites or uses econ-ark
+* ["Scarred Consumption"](https://static1.squarespace.com/static/5bbd7f9165019f8db3ff3f07/t/5c3e3fa30ebbe8bff0f819f1/1547583402626/Draft_MalmendierShen_04jan2019.pdf)
 
 #### Number of REMARKs
 
@@ -164,6 +162,8 @@ Current total: 2
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Hands-On Heterogeneous Agent Macroeconomics |  Goethe University and SAFE (Sustainable Architecture for Finance in Europe)  |  Chris Carroll, Matt White  |  May 2018 (minicourse)  |  [syllabus](https://safe-frankfurt.de/fileadmin/user_upload/editor_common/Events/Chris_Carrol_Syllabus.pdf)  | 
 | Open Source Macro Bootcamp | The Becker Friedman Institute at the University of Chicago  |  Chris Carroll  |  July/August 2018 (two day training)  |  [program site](https://bfi.uchicago.edu/event/2018-open-source-macroeconomics-laboratory-osm-lab-boot-camp/)  | 
+| Hands-On Heterogeneous Agent Macroeconomics |  Summer School for Central Bankers  |  Chris Carroll  |  August 2019 (minicourse)  |  [syllabus](https://github.com/econ-ark/TITLARK/blob/master/Courses/HA-Macro/2019-07-Budapest/syllabus/Syllabus.md)  | 
+| Hands-On Heterogeneous Agent Macroeconomics |  BI University, Oslo |  Chris Carroll  |  Jan-Mar 2020 (minicourse)  |  [syllabus](https://github.com/econ-ark/TITLARK/blob/master/Courses/HA-Macro/2020-01-Oslo/syllabus/Syllabus-Oslo.md)  | 
 
 Included in syllabus but not taught:
 * http://www.princeton.edu/~moll/ECO521_2016/521_SYLLABUS.pdf
