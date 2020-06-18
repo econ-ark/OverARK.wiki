@@ -30,7 +30,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 #### Papers that use/cite HARK
 
-Current total: 5 use, 2 cite (last checked 3/28/2019)
+Current total: 7 use, 2 cite (last checked 3/28/2019)
 
 We find papers that cite HARK using a combination of Google Scholar, by searching for "econ-ark" and for the various DOIs for HARK [listed on Zenodo](https://zenodo.org/record/1332015).  It's important to note that Google Scholar is only able to search abstracts and only for the past year, so we may end up wanting to supplement with Web of Science.
 
@@ -41,7 +41,9 @@ Searches:
 
 List of papers that use HARK:
 
-* ["Limited demand for flexibility–commitment, inertia and inattention in debt repayment" by Erkki Vihriälä]()
+* ["Modeling the Consumption Response to the CARES Act by Carroll, Crawley, Slacalek and White, _Covid Economics_, Issue, 10, 27 April 2020](http://www.slacalek.com/research/ccswConsumptionResponse/ccswConsumptionResponse.pdf) 
+* ["Wealth, Race, and Consumption Smoothing of Typical Income Shocks" by Ganong et al 2020](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3583707)
+* ["Limited demand for flexibility–commitment, inertia and inattention in debt repayment" by Erkki Vihriälä, 2019](https://files.consumerfinance.gov/f/documents/research-conference-2019_paper_vihriala.pdf)
 * ["Consumer Spending During Unemployment: Positive and Normative Implications" by Ganong & Noel (2019) - NBER working paper](https://vihriala.rbind.io/files/limitedDemandJMP.pdf)
 * ["Solving Heterogeneous Agent Models in Discrete Time with Many Idiosyncratic States by Perturbation Methods" by Bayer & Leutticke (2018) - CPER discussion paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3222582)
 * ["Sticky Expectations and Consumption Dynamics" by Carroll et al (2018) - NBER working paper](https://www.nber.org/papers/w24377) 
