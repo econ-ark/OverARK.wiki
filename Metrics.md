@@ -125,13 +125,13 @@ _June 1 2019 to present_ (2020-03-06)
 
 **2020-03-05 - 0.10.4**
 
-* Move non-reusable model code to examples directory, BayerLuetticke, FashionVictim now in examples instead of in HARK code #442
-* Load default parameters for ConsumptionSaving models #466
-* Improved implementation of parallelNelderMead #300
+* Move non-reusable model code to examples directory, BayerLuetticke, FashionVictim now in examples instead of in HARK code #442   __(Feature 8)__
+* Load default parameters for ConsumptionSaving models #466  __(Feature 7)__
+* Improved implementation of parallelNelderMead #300   __(Feature 6)__
 
 **2019-12-12 - 0.10.3**
 
-Added constrained perfect foresight model solution. 
+Added constrained perfect foresight model solution.  __(Feature 5)__
 
 **2019-10-03 - 0.10.2**
 
@@ -141,18 +141,18 @@ _From June 1 2018 to June 1 2019_
 
 * Adding a framework for solving multidimensional models with non-convex value
 functions and occasionally binding constraints, based on the “G2EGM” method by
-Druedahl & Jorgensen (2017).
+Druedahl & Jorgensen (2017).  __(Feature 4)__
 
 * Adding a framework for solving unidimensional models with a discrete-continuous choice
 structure, based on “The endogenous grid method for discrete-continuous dynamic
 choice models with (or without) taste shocks” by Iskhakov, Jorgensen, Rust, and
-Schjerning (Quantitative Economics 2017).
+Schjerning (Quantitative Economics 2017).  __(Feature 3)__
 
 * Improved and expanded warnings for solution non-existence (and other undesirable
-properties) in foundational consumption-savings model.
+properties) in foundational consumption-savings model. __(Feature 2)__
 
 * Generalized meta-parameters for aggregate productivity shocks models, enabling users
-to optimize the routines for their purposes.
+to optimize the routines for their purposes. __(Feature 1)__
 
 #### Courses that teach HARK
 
