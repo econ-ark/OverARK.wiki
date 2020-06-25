@@ -4,15 +4,15 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 | Priority | Category | Metric Name | Value | More Info | In Use | Last Updated | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
-| Crucial  | Outputs  | Papers that use HARK | 7  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020/06/18 |
-| Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes |  |
-| Crucial  | Outputs  | Number of REMARKs | 14  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020/06/18 |
-| Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020/06/18 |
-| Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020/03/06 |
+| Crucial  | Outputs  | Papers that use HARK | 7  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020-06-18 |
+| Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020-06-18 |
+| Crucial  | Outputs  | Number of REMARKs | 14  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020-06-18 |
+| Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020-06-18 |
+| Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020-03-06 |
 | Crucial | Misc | Features added to HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-03-06 |
 | Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |  |
 | Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |  |
-| Significant  | Outputs  | Number of DEMARKs | 19  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes |  |
+| Significant  | Outputs  | Number of DEMARKs | 20  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes | 2020-06-25 |
 | Significant | Events | Events at central banks & government institutions | 3 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | yes |  |
 | Significant | Events | Professional events | 6 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | yes |  |
 | Significant | Online Activity | MyBinder usage | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#mybinder-usage) | no |  |
@@ -64,7 +64,7 @@ Papers found but not included in lists above:
 
 #### Number of REMARKs
 
-Current total: 14 (2020/06/18)
+Current total: 14
 
 The process for newly added REMARKs is outlined [here](https://github.com/econ-ark/OverARK/issues/15), the authoritative list of remarks is the directories in [this folder](https://github.com/econ-ark/REMARK/tree/master/REMARKs).
 
@@ -109,7 +109,7 @@ List of major contributors (in alphabetical order): (2020/03/06)
 
 #### Number of grants
 
-Current total: 2 (2020/03/06)
+Current total: 2 
 
 Grantors:
 * Sloan
@@ -187,7 +187,7 @@ Conference talks about HARK should be listed on the econ-ark Google calendar.  P
 
 #### Number of DEMARKs
 
-Current total: 19
+Current total: 20
 
 The number of DEMARKs is equivalent to the number of .ipynb files in [the DEMARK/notebooks folder](https://github.com/econ-ark/DemARK/tree/master/notebooks).
 
