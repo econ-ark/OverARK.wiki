@@ -19,10 +19,10 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | Conda installations | 4,592 | [link](https://anaconda.org/conda-forge/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Forks on Github | 137 | [link](https://github.com/econ-ark/HARK/network/members) | yes | 2020-06-25 |
 | Significant | Online Activity | Total contributors to HARK repository | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |  |
-| Significant | Online Activity | Issues submitted on Github | 130 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |  |
-| Significant | Online Activity | Average response time to Github issues | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |  |
-| Significant | Online Activity | PRs submitted on Github | 161 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes |  |
-| Significant | Online Activity | Average response time to Github PRs | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |  |
+| Significant | Online Activity | Issues submitted on Github | 327 - 141 (43%) open | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
+| Significant | Online Activity | PRs submitted on Github | 400 - 12 (3%) open | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
+| Significant | Online Activity | % of Github issues with responses| yes | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |  |
+| Significant | Online Activity | % of Github PRs merged | yes | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |  |
 | Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) | no |  |
 
 ### Metric Details
@@ -263,11 +263,11 @@ This returns the following list, which I have edited lightly for known non-human
 
 #### Github issues & PRs
 
-Current totals: 130 (issues) and 161 (PRs) (checked 5/22/2019)
+Current totals: 327 issues, 141 (43%) open; 400 pull requests, 12 (3%) open 
 
 Currently we're just getting all issues and PRs in the HARK repository, but ideally we would distinguish between issues/PRs from core contributors and from the community.
 
-Also we don't currently have an easy way to track how long the issues are open, although it should be fairly easy to write a script to calculate this via the Github API, and probably someone has already written a script that does this.
+For now we use [Shauna's old project](http://should-you-contribute.github.io/) to track % of issues responded to and % of PRs merged.  We probably want a slightly different metric that's harder to measure.
 
 #### % test coverage
 
