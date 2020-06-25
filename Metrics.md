@@ -18,7 +18,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | Pip installations | 34,592 | [link](https://pepy.tech/project/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Conda installations | 4,592 | [link](https://anaconda.org/conda-forge/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Forks on Github | 137 | [link](https://github.com/econ-ark/HARK/network/members) | yes | 2020-06-25 |
-| Significant | Online Activity | Total contributors to HARK repository | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |  |
+| Significant | Online Activity | Total contributors to HARK repository | 32 | [link](https://github.com/econ-ark/HARK/graphs/contributors) | yes | 2020-06-25 |
+| Significant | Online Activity | Unique Cloners | 69 | [link](https://github.com/econ-ark/HARK/graphs/traffic) | yes | 2020-06-25 |
 | Significant | Online Activity | Issues submitted on Github | 327 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
 | Significant | Online Activity | % Issues Open | 141 (43%) | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
 | Significant | Online Activity | % Issues With Replies in Last Month | 52% | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
@@ -239,28 +240,6 @@ This is a catch-all category for outreach not captured by the category "courses"
 | Feb 16, 2018 | Chris Carroll | University of Delaware | seminar: Sticky Expectations and Consumption Dynamics | [link](https://web.archive.org/web/20180608170750/https://sites.udel.edu/econseminar/seminar-in-applied-economics/)|
 | Dec 18, 2017 | Chris Carroll | Australian National University | seminar: The Distribution of Wealth and the Marginal Propensity to Consume | [link](https://www.rse.anu.edu.au/seminars-events/calendar/previous-years-seminars/2017/) |
 | October 4, 2017 | Chris Carroll | University of Copenhagen | untitled seminar | |
-
-#### MyBinder Usage
-
-Current total: TBD
-
-#### Github total contributors
-
-Current total: 33 (checked 5/22/2019)
-
-The following script gets a list of unique pull request submitters:
-
-    from github3 import login
-    gh = login($username, password='$password')
-    hark = gh.repository(owner='econ-ark', repository='HARK')
-    unique_authors = set([])
-    for pull in hark.pull_requests(state="all"):
-      unique_authors.add(pull.user.login)
-    print(unique_authors)
-
-This returns the following list, which I have edited lightly for known non-human/duplicate accounts:
-
-'iworld1991', 'MridulS', 'pavelsolis', 'jackiekazil', 'hameerabbasi', 'gerottoluca', 'pkofod', 'npalmer-professional', 'akaufman10', 'jkoosak1', 'tanyaschlusser', 'mnwhite', 'shaunagm', 'ccutsail', 'jasonaowen', 'brainwane', 'llorracc', 'Yeabin', 'TimMunday', 'DrDrij', 'emmakalish', 'shujaatkhan', 'dclow', 'ganong123',  'jvasile', 'derinaksit', 'rsaavy', 'StephenSchroeder', 'zhangtl09', 'aawalker9', 'edmundcrawley', 'mgerring', 'keithblaha'
 
 #### Github issues & PRs
 
