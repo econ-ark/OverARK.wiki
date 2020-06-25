@@ -10,11 +10,11 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020-06-18 |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020-03-06 |
 | Crucial | Misc | Features added to HARK | 14 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-06-25 |
-| Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |  |
-| Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |  |
+| Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes | 2020-06-25 |
+| Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes | 2020-06-25 |
 | Significant  | Outputs  | Number of DEMARKs | 20  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes | 2020-06-25 |
-| Significant | Events | Events at central banks & government institutions | 5 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | yes |  |
-| Significant | Events | Professional events | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | yes |  |
+| Significant | Events | Events at central banks & government institutions | 5 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | yes | 2020-06-25 |
+| Significant | Events | Professional events | 7 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | yes | 2020-06-25 |
 | Significant | Online Activity | Pip installations | 34,592 | [link](https://pepy.tech/project/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Conda installations | 4,592 | [link](https://anaconda.org/conda-forge/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Forks on Github | 137 | [link](https://github.com/econ-ark/HARK/network/members) | yes | 2020-06-25 |
