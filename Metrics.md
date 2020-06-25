@@ -25,7 +25,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | % Issues With Replies in Last Month | 52% | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
 | Significant | Online Activity | PRs submitted on Github | 400 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
 | Significant | Online Activity | % of Github PRs merged | 388 (97%) | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
-| Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) | no |  |
+| Significant | Misc | % test coverage of HARK | 72% | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) | yes | 2020-06-25 |
 
 ### Metric Details
 
@@ -251,9 +251,11 @@ For now we use [Shauna's old project](http://should-you-contribute.github.io/) t
 
 #### % test coverage
 
-Current total: TBD
+Current total: 72%
 
-More details [here](https://github.com/econ-ark/OverARK/wiki/Code-Coverage).  To run, may need to start a new virtualenv, if so install coverage AND pytest.  Then: `coverage run -m pytest`.
+More details [here](https://github.com/econ-ark/OverARK/wiki/Code-Coverage).  To run, may need to start a new virtualenv, if so install coverage AND pytest.  Then: `coverage run --omit=/venv/ -m pytest`.  Run `coverage html` to get the html version.
+
+Use https://tableconvert.com/ to get from coverage's output to markdown.
 
 ## "Nice to have" metrics 
 
