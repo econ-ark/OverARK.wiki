@@ -253,7 +253,7 @@ For now we use [Shauna's old project](http://should-you-contribute.github.io/) t
 
 Current total: TBD
 
-This will be easy enough to track once we build a test coverage check into our continuous integration pipeline.
+More details [here](https://github.com/econ-ark/OverARK/wiki/Code-Coverage).  To run, may need to start a new virtualenv, if so install coverage AND pytest.  Then: `coverage run -m pytest`.
 
 ## "Nice to have" metrics 
 
