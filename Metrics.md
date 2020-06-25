@@ -19,10 +19,11 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Online Activity | Conda installations | 4,592 | [link](https://anaconda.org/conda-forge/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Forks on Github | 137 | [link](https://github.com/econ-ark/HARK/network/members) | yes | 2020-06-25 |
 | Significant | Online Activity | Total contributors to HARK repository | 33 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#Github-total-contributors) | yes |  |
-| Significant | Online Activity | Issues submitted on Github | 327 - 141 (43%) open | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
-| Significant | Online Activity | PRs submitted on Github | 400 - 12 (3%) open | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
-| Significant | Online Activity | % of Github issues with responses| yes | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |  |
-| Significant | Online Activity | % of Github PRs merged | yes | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | no |  |
+| Significant | Online Activity | Issues submitted on Github | 327 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
+| Significant | Online Activity | % Issues Open | 141 (43%) | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
+| Significant | Online Activity | % Issues With Replies in Last Month | 52% | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
+| Significant | Online Activity | PRs submitted on Github | 400 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
+| Significant | Online Activity | % of Github PRs merged | 388 (97%) | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#github-issues--prs) | yes | 2020-06-25 |
 | Significant | Misc | % test coverage of HARK | tbd | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#-test-coverage) | no |  |
 
 ### Metric Details
