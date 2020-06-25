@@ -9,7 +9,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial  | Outputs  | Number of REMARKs | 14  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020-06-18 |
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020-06-18 |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020-03-06 |
-| Crucial | Misc | Features added to HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-03-06 |
+| Crucial | Misc | Features added to HARK | 14 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-06-25 |
 | Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |  |
 | Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |  |
 | Significant  | Outputs  | Number of DEMARKs | 20  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes | 2020-06-25 |
@@ -117,11 +117,27 @@ Grantors:
 
 #### Features added to HARK
 
-Current total: 8 
+Current total: 14
 
 As part of the release process, the release manager (current @shaunagm) checks in the release notes for additional economic modeling features and adds them here.  Submitters of pull requests will be asked to specify if their changes add any new features and/or families of features.  This metric therefore gets updated with each release.  To see features added over time, view the release notes for each version.
 
-_June 1 2019 to present_ (2020-03-06)
+_June 1 2020 to present_ (2020-06-25)
+
+No new releases since June 1 2020.
+
+_June 1 2019 to June 1 2020_ 
+
+**2020-04-17 - 0.10.6**
+
+* Add Bellman equations for cyclical model example __(Feature 14)__
+* read_shocks now reads mortality as well __(Feature 13)__
+* Discrete probability distributions are now classes __(Feature 12)__
+
+**2020-03-24 - 0.10.5**
+
+* Default parameters dictionaries for ConsumptionSaving models have been moved from ConsumerParameters to nearby the classes that use them. __(Feature 11)__
+* Improvements and cleanup of ConsPortfolioModel, and adding the ability to specify an age-varying list of RiskyAvg and RiskyStd. __(Feature 10)__
+* Rewrite and simplification of ConsPortfolioModel solver. __(Feature 9)__
 
 **2020-03-05 - 0.10.4**
 
