@@ -13,8 +13,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes |  |
 | Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes |  |
 | Significant  | Outputs  | Number of DEMARKs | 20  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes | 2020-06-25 |
-| Significant | Events | Events at central banks & government institutions | 3 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | yes |  |
-| Significant | Events | Professional events | 6 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | yes |  |
+| Significant | Events | Events at central banks & government institutions | 5 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#events-at-central-banks--government-institutions) | yes |  |
+| Significant | Events | Professional events | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#professional-events) | yes |  |
 | Significant | Online Activity | Pip installations | 34,592 | [link](https://pepy.tech/project/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Conda installations | 4,592 | [link](https://anaconda.org/conda-forge/econ-ark) | yes | 2020-06-25 |
 | Significant | Online Activity | Forks on Github | 137 | [link](https://github.com/econ-ark/HARK/network/members) | yes | 2020-06-25 |
@@ -216,15 +216,15 @@ By events, we mean in-person meetings hosted by, run by, or dedicated in large p
 
 ##### Events at central banks & government institutions 
 
-Current total: 3
+Current total: 5
 
 | Date  | Presenter | Venue | Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| March 2019 | Chris Carroll | Norges Bank (the central bank of Norway) and Statistics Norway
-(the agency that compiles and controls the National Registry data) | informal presentation | |
+| May 2020 | Edmund Crawley | virtual presentation to Board of Governors of the Fed  |  presentation of pandemic work | |
+| spring 2020 | Chris Carroll | virtual seminar "at" International Monetary Fund | presentation of pandemic work | |
+| March 2019 | Chris Carroll | Norges Bank (the central bank of Norway) and Statistics Norway (the agency that compiles and controls the National Registry data) | informal presentation | |
 | May 31 - Jun 6, 2018 | Chris Carroll | Bank of England | untitled seminar | [link](https://web.archive.org/web/20180608172057/https://www.bankofengland.co.uk/research/visitor-programme) |
-| Oct 5-6, 2017 | Chris Carroll | Danmarks Nationalbank, Deutsche Bundesbank and
-Norges Bank | | [link](https://web.archive.org/web/20180608165927/http://www.nationalbanken.dk/en/research/conferences_and_seminars/Pages/Conferences.aspx) |
+| Oct 5-6, 2017 | Chris Carroll | Danmarks Nationalbank, Deutsche Bundesbank and Norges Bank | | [link](https://web.archive.org/web/20180608165927/http://www.nationalbanken.dk/en/research/conferences_and_seminars/Pages/Conferences.aspx) |
 
 ##### Professional events
 
@@ -234,6 +234,7 @@ This is a catch-all category for outreach not captured by the category "courses"
 
 | Date  | Presenter | Venue | Title | Link to More Info |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| spring 2020 | Chris Carroll | Johns Hopkins University | Presentation to the JHU university-wide consortium of researchers working on topics relating to Covid-19 | |
 | May 6, 2019 | Shauna Gordon-McKeon, Chris Carroll, Matt White | PyCon | development sprint | |
 | Jun 19-21, 2018 | Chris Carroll, Matt White | Computation in Economics and Finance Conference | attended/co-organized "Developers Summit" | |
 | June 7, 2018 | Chris Carroll | Eurosystem Household Finance and Consumption Network, Bratislava | | |
