@@ -31,7 +31,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 #### Papers that use/cite HARK
 
-Current total: 7 use, 2 cite (last checked 6/18/2020)
+Current total: 8 use, 2 cite (last checked 7/31/2020)
 
 We find papers that cite HARK using a combination of Google Scholar, by searching for "econ-ark" and for the various DOIs for HARK [listed on Zenodo](https://zenodo.org/record/1332015).  It's important to note that Google Scholar is only able to search abstracts and only for the past year, so we may end up wanting to supplement with Web of Science.
 
@@ -42,7 +42,8 @@ Searches:
 
 List of papers that use HARK:
 
-* ["Modeling the Consumption Response to the CARES Act by Carroll, Crawley, Slacalek and White, _Covid Economics_, Issue, 10, 27 April 2020](http://www.slacalek.com/research/ccswConsumptionResponse/ccswConsumptionResponse.pdf) 
+* ["Software Engineering as Research Method: Aligning Roles in Econ-ARK" by Benthall, S. and Seth, M. . In Meghann Agarwal, Chris Calloway, Dillon Niederhut and David Shupe, editors, Proceedings of the 19th Python in Science Conference, pages 156 – 161, 2020. doi:10.25080/Majora-342d178e-015](http://conference.scipy.org/proceedings/scipy2020/sebastian_benthall.html)
+* ["Modeling the Consumption Response to the CARES Act" by Carroll, Crawley, Slacalek and White, _Covid Economics_, Issue, 10, 27 April 2020](http://www.slacalek.com/research/ccswConsumptionResponse/ccswConsumptionResponse.pdf) 
 * ["Wealth, Race, and Consumption Smoothing of Typical Income Shocks" by Ganong et al 2020](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3583707)
 * ["Limited demand for flexibility–commitment, inertia and inattention in debt repayment" by Erkki Vihriälä, 2019](https://files.consumerfinance.gov/f/documents/research-conference-2019_paper_vihriala.pdf)
 * ["Consumer Spending During Unemployment: Positive and Normative Implications" by Ganong & Noel (2019) - NBER working paper](https://vihriala.rbind.io/files/limitedDemandJMP.pdf)
