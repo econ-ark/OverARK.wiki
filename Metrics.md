@@ -4,8 +4,8 @@ This page lists the metrics that we're using to track the progress of the econ-A
 
 | Priority | Category | Metric Name | Value | More Info | In Use | Last Updated | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
-| Crucial  | Outputs  | Papers that use HARK | 7  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020-06-18 |
-| Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020-06-18 |
+| Crucial  | Outputs  | Papers that use HARK | 8  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020-07-31 |
+| Crucial  | Outputs  | Papers that cite HARK | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#papers-that-usecite-hark)  | yes | 2020-07-31 |
 | Crucial  | Outputs  | Number of REMARKs | 14  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020-06-18 |
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020-06-18 |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020-06-25 |
