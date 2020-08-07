@@ -10,7 +10,7 @@ See full release history / version history [on PyPI](https://pypi.org/project/ec
 - [x] Check if DemARK build is failing: https://github.com/econ-ark/DemARK
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
 - [x] Collect release notes (see below), when finalized add to CHANGES.md.
-- [x] Bump version number in setup.py and in `__init__.py` (`__version__`).
+- [x] Bump version number in setup.py and in `setup.cfg` and `__init__.py`.
 - [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
 - [x] Package with `python setup.py sdist`
 - [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
