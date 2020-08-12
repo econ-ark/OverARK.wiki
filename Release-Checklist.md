@@ -9,6 +9,7 @@ You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/mas
 ### Steps for creating a new release
 
 - [x] Check if DemARK build is failing: https://github.com/econ-ark/DemARK
+- [x] Follow the SciPy ecosystem policy on NumPy and Python dependencies, [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html)
 - [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
 - [x] Collect release notes (see below), when finalized add to CHANGES.md.
 - [x] Bump version number in setup.py and in `setup.cfg` and `__init__.py`.
