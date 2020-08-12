@@ -1,0 +1,22 @@
+### Release History
+
+* Latest release: [0.10.7](https://pypi.org/project/econ-ark/0.10.7/)
+
+See full release history / version history [on PyPI](https://pypi.org/project/econ-ark/) and [on Conda](https://anaconda.org/conda-forge/econ-ark). 
+
+You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/master/Documentation/CHANGELOG.md) for details.
+
+### Steps for creating a new release
+
+- [x] Check if DemARK build is failing: https://github.com/econ-ark/DemARK
+- [x] Check that all PRs that should have "ready for next release" label do, ping authors for release notes as needed.
+- [x] Collect release notes (see below), when finalized add to CHANGES.md.
+- [x] Bump version number in setup.py and in `setup.cfg` and `__init__.py`.
+- [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
+- [x] Package with `python setup.py sdist`
+- [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+- [x] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
+- [x] If above works, push to regular PyPI: `twine upload dist/*`
+- [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
+- [x] Bump up version on [econ-ark-feedstock](https://github.com/conda-forge/econ-ark-feedstock) to make it available through conda package manager. It can done manually via a PR against the recipe.yml file or wait for the bot to create a new PR automatically.
+
