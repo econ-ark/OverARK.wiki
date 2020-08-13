@@ -9,7 +9,7 @@ This page lists the metrics that we're using to track the progress of the econ-A
 | Crucial  | Outputs  | Number of REMARKs | 14  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-remarks) | yes | 2020-06-18 |
 | Crucial | Online Activity | Major contributors| 11 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-major-contributors) | yes | 2020-06-18 |
 | Crucial  | Funding | Number of grants | 2  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-grants)  |  yes | 2020-06-25 |
-| Crucial | Misc | Features added to HARK | 14 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-06-25 |
+| Crucial | Misc | Features added to HARK | 18 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#features-added-to-hark) | yes | 2020-08-13 |
 | Significant | Outputs |  Courses that teach HARK | 2 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#courses-that-teach-hark) |yes | 2020-06-25 |
 | Significant | Outputs |  Conference talks about HARK | 8 | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#conference-talks-about-hark) | yes | 2020-06-25 |
 | Significant  | Outputs  | Number of DEMARKs | 20  | [link](https://github.com/econ-ark/OverARK/wiki/Metrics#number-of-demarks)  |  yes | 2020-06-25 |
@@ -123,13 +123,18 @@ Grantors:
 
 #### Features added to HARK
 
-Current total: 14
+Current total: 18
 
 As part of the release process, the release manager (current @shaunagm) checks in the release notes for additional economic modeling features and adds them here.  Submitters of pull requests will be asked to specify if their changes add any new features and/or families of features.  This metric therefore gets updated with each release.  To see features added over time, view the release notes for each version.
 
 _June 1 2020 to present_ (2020-06-25)
 
-No new releases since June 1 2020.
+**2020-08-08 - 0.10.7**
+
+* Add a custom KrusellSmith Model __(Feature 18)__
+* Simulations now uses a dictionary history to store state history instead of _hist attributes __(Feature 17)__
+* Removed time flipping and time flow state, "forward/backward time" through data access __(Feature 16)__
+* Simulation draw methods are now individual distributions like Uniform, Lognormal, Weibull __(Feature 15)__
 
 _June 1 2019 to June 1 2020_ 
 
