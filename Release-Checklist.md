@@ -1,6 +1,6 @@
 ### Release History
 
-* Latest release: [0.10.7](https://pypi.org/project/econ-ark/0.10.7/)
+* Latest release: [0.10.8](https://pypi.org/project/econ-ark/0.10.8/)
 
 See full release history / version history [on PyPI](https://pypi.org/project/econ-ark/) and [on Conda](https://anaconda.org/conda-forge/econ-ark). 
 
