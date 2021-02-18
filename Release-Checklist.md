@@ -21,5 +21,6 @@ You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/mas
 - [x] If above works, push to regular PyPI: `twine upload dist/*`
 - [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
 - [x] Tag a release for DemARK and update binder links and requirements.txt with the econ-ark release, create a new release here: [on releases page](https://github.com/econ-ark/DemARK/releases)
+- [x] [econ-ark website binder update] TODO
 - [x] Bump up version on [econ-ark-feedstock](https://github.com/conda-forge/econ-ark-feedstock) to make it available through conda package manager. It can done manually via a PR against the recipe.yml file or wait for the bot to create a new PR automatically.
 
