@@ -21,6 +21,8 @@ You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/mas
 - [x] If above works, push to regular PyPI: `twine upload dist/*`
 - [x] Tag release on Github and create new release here: [on releases page](https://github.com/econ-ark/HARK/releases/).
 - [x] Tag a release for DemARK and update binder links(README.md) and requirements.txt with the econ-ark release, create a new release here: [on releases page](https://github.com/econ-ark/DemARK/releases)
+  - This is a two-step process. First,[update the repository links](https://github.com/econ-ark/DemARK/commit/cf7f40feb59366110872732c5f453e2e343e995a) to fix the version of HARK.
+  - After the release, [revert these links back](https://github.com/econ-ark/DemARK/commit/6cce34e9111f3d33e4e26e74fbad7ffb67a3c62b) so that DemARK floats its dependencies, especially with respect to HARK master.
 - [x] [econ-ark website binder update] TODO
 - [x] Bump up version on [econ-ark-feedstock](https://github.com/conda-forge/econ-ark-feedstock) to make it available through conda package manager. It can done manually via a PR against the recipe.yml file or wait for the bot to create a new PR automatically.
 
