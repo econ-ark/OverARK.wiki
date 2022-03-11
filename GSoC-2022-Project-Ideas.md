@@ -12,7 +12,7 @@ Before tackling a bigger project it is a good idea to start with some beginner i
 
 # Projects
 
-* [Idea-1](#idea-1)
+* [Matricized Simulations](#matricized-simulations)
 
 ## Expected benefits of working on Econ-Ark
 Students can who work on Econ-Ark can expect to their skillset to grow in (depending on the project)
@@ -21,12 +21,14 @@ Students can who work on Econ-Ark can expect to their skillset to grow in (depen
 
 ---
 
-## Idea-1
+## Matricized simulations
+
+General methods for deriving transition matrix versions of solved models...
 
 
 ### Related issues
 
-* 
+* [Distribution Libraries](https://github.com/econ-ark/HARK/wiki/Distribution-Libraries) 
 
 ### Possible mentors
 * Christopher Carroll
