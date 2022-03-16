@@ -14,12 +14,17 @@ Many more demonstrations of the use of the toolkit to solve economic problems ar
 
 New contributors should read the [contributing guide](https://hark.readthedocs.io/en/stable/contributing/CONTRIBUTING.html), familiarize themselves with the available HARK [documentation](https://hark.readthedocs.io/en/latest/), and know the basics of git and [github](https://guides.github.com/activities/hello-world/).
 
-# Project
+# Projects
 
-* The toolkit has an experimental implementation of a specific example of [Auclert, Ronglie, and Straub](https://scholar.harvard.edu/straub/publications/using-sequence-space-solve-and-estimate-heterogeneous-agent-models)'s method of solving heterogeneous agent macroeconomic models.  The project would be to integrate that experimental method fully into the toolkit.  This would involve several steps:
 
-1. Standardizing and improving the tools for generating approximating Markov transition matrices to represent the dynamic evolution of populations of agents
-1. Creating a tool that would take a high-level description of the linearization of the model in response to an MIT shock.  
+### Implementation of Auclert, Ronglie, and Straub's method of solving heterogeneous agent macroeconomic models
+The toolkit has an experimental implementation of a specific example of [Auclert, Ronglie, and Straub](https://scholar.harvard.edu/straub/publications/using-sequence-space-solve-and-estimate-heterogeneous-agent-models)'s method of solving heterogeneous agent macroeconomic models.  The project would be to integrate that experimental method fully into the toolkit.
+
+#### Expected Outcomes
+This would involve several steps:
+
+- Standardizing and improving the tools for generating approximating Markov transition matrices to represent the dynamic evolution of populations of agents
+- Creating a tool that would take a high-level description of the linearization of the model in response to an MIT shock.  
    * Inputs would include:
        * The model type being linearized (e.g., `ConsIndShockType`)
        * The duration of the transition back to steady state (e.g., 160 quarters)
@@ -29,6 +34,17 @@ New contributors should read the [contributing guide](https://hark.readthedocs.i
        * The appropriately constructed agent type 
        * A set of tools to conduct simulations of the model
 
+#### Info
+Expected size: 350h
+
+Difficulty rating: hard
+
+Potential Mentors:
+- [Christopher Carroll](https://www.econ2.jhu.edu/people/ccarroll/)
+    - Professor of economics at [Johns Hopkins University](https://econ.jhu.edu)
+    - [Google Scholar](https://scholar.google.com/citations?user=JY7jfgsAAAAJ&hl=en)
+
+
 ## Expected benefits of working on Econ-ARK
 Students can who work on Econ-ARK can expect to their skillset to grow in (depending on the project)
 * Economic Agent Modelling
@@ -36,7 +52,5 @@ Students can who work on Econ-ARK can expect to their skillset to grow in (depen
 * Dynamic Stochastic Optimization Mathematics
 
 ### Mentor
-* [Christopher Carroll](https://www.econ2.jhu.edu/people/ccarroll/)
-   * Professor of economics at [Johns Hopkins University](https://econ.jhu.edu)
-   * [Google Scholar](https://scholar.google.com/citations?user=JY7jfgsAAAAJ&hl=en)
+
 
