@@ -14,7 +14,7 @@ You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/mas
 - [x] Collect release notes (see below), when finalized add to CHANGELOG.md.
 - [x] Bump version number in `pyproject.toml` and `__init__.py`.
 - [x] Submit & merge PR to HARK master branch containing release notes & other above changes.
-- [x] Package with `python setup.py sdist`
+- [x] Package with `python -m build`. This will create a `dist/` directory with source distribution files in it.
 - [x] Push to test-PyPI: `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
 - [x] [Test](https://packaging.python.org/guides/using-testpypi/#using-testpypi-with-pip) the version from test-PyPI: `pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple econ-ark` (will need different command to test a dev release)
 - [x] Or.... try running `pip install dist/econ-ark-0.10.8.tar.gz` or the equivalent for the new release
