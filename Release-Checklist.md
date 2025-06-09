@@ -1,6 +1,6 @@
 ### Release History
 
-* Latest release: [0.10.8](https://pypi.org/project/econ-ark/0.10.8/)
+* Latest release: [0.16.0](https://pypi.org/project/econ-ark/0.16.0/)
 
 See full release history / version history [on PyPI](https://pypi.org/project/econ-ark/) and [on Conda](https://anaconda.org/conda-forge/econ-ark). 
 
@@ -27,3 +27,9 @@ You can also check out [the changelog](https://github.com/econ-ark/HARK/blob/mas
 - [x] [econ-ark website binder update] TODO
 - [x] Bump up version on [econ-ark-feedstock](https://github.com/conda-forge/econ-ark-feedstock) to make it available through conda package manager. It can done manually via a PR against the recipe.yml file or wait for the bot to create a new PR automatically.
 
+MNW notes:
+
+- Need to `pip install build` and `pip install twine`
+- MNW has stored his API token in his recovery codes file
+- can't paste into terminal on Windows; user PowerShell and right-click to paste
+- don't forget to attach binaries from /dist/ to the release
